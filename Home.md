@@ -9,7 +9,7 @@
 S = list(map(int, input().split()))
 ref = [False]*(max(S)*2+1)
 ```
->  위와 같이 메모 참조 리스트의 max 길이 설정하는데 있어 오류가 있었다.  
+>  위와 같이 메모 참조 리스트의 max 길이 설정하는데 있어 오류를 범함.  
 >  주어진 수열의 최대값에 2배를 하면 넉넉하리라 생각했는데,   
 >  Runtime error (index out of bounce)가 떴다.  
 
