@@ -1,7 +1,7 @@
 # BruteForce or Reclusive 
-## DS530 [S1]14225
+## DS530 [S1][14225](https://www.acmicpc.net/problem/14225)
 ### 문제 요약: 
-> 수열이 주어지는데, 해당 수열의 부분 집합에 해당하는 수열의 합으로   
+> 수열이 주어지는데, 해당 수열의 부분 집합으로 수열의 합을 나타낼때     
 > 나타낼 수 없는 가장 작은 수를 구하는 것.
 ### 🔒  issue1   
 ```python 
@@ -47,3 +47,4 @@ for idx, num in enumerate(ref):
 > 0 무시하고 +1 잡아두고, 해당 숫자와 참조 index가 동일하게 두는 버릇이 있는데,  
 > 한번더 생각할 여지가 있다는것! 명심하자  
   
+[Source Code](https://github.com/minchjung/Algorithm/blob/main/DS2_530Reculsive09_py/S1_14225.py)
