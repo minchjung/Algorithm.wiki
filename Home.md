@@ -58,7 +58,7 @@ for idx, num in enumerate(ref):
 > 조합을 체크하고, 참조 List를 조회 하는 for문은 독립적이다.    
 > 즉 시간복잡도는 O(200만 + 400만 +알파) = O(600만)    
 > 대략 5000만을 넘기면 for문 하나로 같이 조회하거나 다른 방식을 생각할텐데...    
-> 제한시간은 2초로 넉넉.  그냥하면 된다.     
+> 제한시간은 2초로 넉넉.  그냥하면 된다. 라고 생각해서 메모 조회로 풀어갔다.      
 > 최대 시간이 620ms로 나온걸 보면, 대충 계산한게 거의 맞아 보인다??   
 [__Problem__](https://www.acmicpc.net/problem/14225)  
 [__Source Code__](https://github.com/minchjung/Algorithm/blob/main/DS2_530Reculsive09_py/S1_14225.py)
