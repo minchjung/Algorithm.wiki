@@ -58,5 +58,6 @@ for idx, num in enumerate(ref):
 > 코드를 보면 조합을 체크하고, 참조 List를 조회 하는 for문은 독립적이다.   
 > 즉 시간복잡도는 O(200만 + 200만 +알파) = O(400만)  
 > 제한시간은 2초로 넉넉.  그냥하면 된다고 생각해 위 풀이를 선택했다.   
+> 최대 시간이 620ms로 대충 계산한게 거의 맞아 보인다.   
 [__Problem__](https://www.acmicpc.net/problem/14225)  
 [__Source Code__](https://github.com/minchjung/Algorithm/blob/main/DS2_530Reculsive09_py/S1_14225.py)
