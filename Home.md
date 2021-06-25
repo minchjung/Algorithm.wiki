@@ -45,6 +45,7 @@ for idx, num in enumerate(ref):
 ```
 > 그냥 index +1 값이 참조 숫자라 놓고 수정해 주면 해결된다.  
 > 0 무시하고 +1 잡아두고, 해당 숫자와 참조 index가 동일하게 두는 버릇이 있는데,  
-> 한번더 생각할 여지가 있다는것! 명심하자  
-[Problem](https://www.acmicpc.net/problem/14225)  
-[Source Code](https://github.com/minchjung/Algorithm/blob/main/DS2_530Reculsive09_py/S1_14225.py)
+> 한번더 생각할 여지가 있다는것! 명심하자    
+
+[__Problem__](https://www.acmicpc.net/problem/14225)  
+[__Source Code__](https://github.com/minchjung/Algorithm/blob/main/DS2_530Reculsive09_py/S1_14225.py)
