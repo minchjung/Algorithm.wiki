@@ -3,12 +3,12 @@
 ### 문제 요약: 
 > 수열이 주어지는데, 해당 수열의 부분 집합으로 수열의 합을 나타낼때     
 > 나타낼 수 없는 가장 작은 수를 구하는 것.
+> (BackTracking)으로 풀이 하려는데  (결국 DP 와 DFS의 짬뽕 형태로..)
 ### 🔒  issue1   
 ```python 
 S = list(map(int, input().split()))
 ref = [False]*(max(S)*2+1)
 ```
-> (BackTracking)으로 풀이 하려는데  (결국 DP 와 DFS의 짬뽕 형태로..)
 >  위와 같이 메모 참조 리스트의 max 길이 설정하는데 있어 오류가 있었다.  
 >  주어진 수열의 최대값에 2배를 하면 넉넉하리라 생각했는데,   
 >  Runtime error (index out of bounce)가 떴다.  
