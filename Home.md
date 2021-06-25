@@ -22,7 +22,7 @@ ref = [False]*(max(S)*n+1)
 > 최대값*n +1 만큼 잡아주면 최대 길이를 설정하게 된다.    
 > 항상 넉넉히!! 
 
-### 🔒 issue2 : 
+### 🔒 issue2 
 
 ```python 
 for i in range(n+1):  backTrack(i+1)
