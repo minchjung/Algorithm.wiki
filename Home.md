@@ -34,7 +34,7 @@ for idx, num in enumerate(ref):
 ```
 > 길이가 1 인 수열이 들어 올때,   
 > 참조 리스트에서 index 0 무시하고 1부터 확인하게 되면   
-> 수열 크기가 1이고 수열 값도 1인 인풋이 들어와 출력값이 없게된다.    
+> 수열 크기가 1이고 수열 값도 1인 입력 case에서 출력값이 없게된다.    
 ### 🔑 Soln2   
 ```python
 for i in range(n): backTrack(i+1)
