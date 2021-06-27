@@ -64,6 +64,7 @@ for idx, num in enumerate(ref):
 > 최대 시간: 620ms  
 ### 🖖 참고2
 > 풀이를 구글해 보면 비트마스크 연산의 대표적 예제라고 하면서 다들 풀고 있다.  
+> 뭔지 모르것다 ㅠ  
 > 다음에 알아보자 비트마스크!  
   
 [__Problem__](https://www.acmicpc.net/problem/14225)  
