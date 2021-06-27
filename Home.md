@@ -47,7 +47,7 @@ for idx, num in enumerate(ref):
 > 0 무시하고 +1 잡아두고, __해당 숫자와 참조 index를 동일하게 두는 버릇이__ 있는데,  
 > __한번더 생각__ 할 여지가 있다는것! 명심하자    
 
-### 🖖 참고
+### 🖖 참고1 
 > 수열의 최대 크기가 20 이고 max 숫자는 10만.   
 > ref를 최대로 조회하게 되면 빅오= O(200만) 
 > 
@@ -63,6 +63,9 @@ for idx, num in enumerate(ref):
 > 제한시간은 2초로 넉넉.  그냥하면 된다.  
 > 라고 생각해 메모 조회로 풀어갔다.      
 > 최대 시간: 620ms  
+### 🖖 참고2
+> 풀이를 구글해 보면 비트마스크 연산의 대표적 예제라고 하면서 다들 풀고 있다.  
+> 다음에 알아보자 비트마스크!  
   
 [__Problem__](https://www.acmicpc.net/problem/14225)  
 [__Source Code__](https://github.com/minchjung/Algorithm/blob/main/DS2_530Reculsive09_py/S1_14225.py)
