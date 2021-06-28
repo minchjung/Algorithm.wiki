@@ -87,4 +87,4 @@ def goCheck(culTo_change):
 > 비트연산 로직은 아래를 참조   
 > [비트연산 Working on](https://github.com/minchjung/Algorithm/wiki/BitMask) 
 
-[SourceCode]()
+[SourceCode](https://github.com/minchjung/Algorithm/blob/main/DS3_711Greedy07/py2.py)
