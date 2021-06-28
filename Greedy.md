@@ -1,5 +1,5 @@
 # 711[Greedy][G1]1285-백준(BOJ)1285 동전 뒤집기
-## 🧾 문제 요약 [link](https://www.acmicpc.net/problem/1285)
+## 🧾 문제 요약 [링크](https://www.acmicpc.net/problem/1285)
 > N제곱의 정사각 행렬에 동전이 놓여져있다.  
 > 동전은 앞뒤로 구분되고,
 > 이를 뒤집을 수 있는 방식이 있다. 
