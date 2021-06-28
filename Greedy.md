@@ -92,8 +92,8 @@ def goCheck(culTo_change):
 > 구성할 수 있다.   
 >  
 ## 🔑 Soln2  
-> 비트연산 로직은 아래를 참조   
-> [__비트연산 Working on__](https://github.com/minchjung/Algorithm/wiki/BitMask)   
-> [__참조출저__](https://rebro.kr/63)  
+> 비트마스크 로직은 아래를 참조   
+> [__비트마스크__](https://github.com/minchjung/Algorithm/wiki/BitMask)   
+
 ## 
 [__SourceCode__](https://github.com/minchjung/Algorithm/blob/main/DS3_711Greedy07/py2.py)  
