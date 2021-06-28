@@ -1,6 +1,6 @@
 
 # 📁 611 BFS G5 9019 - 백준(BOJ)9019 DSLR 
-### 🧾 문제 요약 
+### 🧾 문제 요약 [링크](https://www.acmicpc.net/problem/9019)
 > 0 이상 10,000 미만의 수 A가 주어지면     
 > 정해진 연산 규칙 D, S, L, R에 따라 숫자를 바꿀 수 있다.  
 > 입력으로 테스트 케이스, A와B가 주어지는데  
@@ -110,5 +110,5 @@ for _ in range(T):
 >> * 함수로 처리 
 
 
-[Problem](https://www.acmicpc.net/problem/9019)    
+    
 [Source Code](https://github.com/minchjung/Algorithm/blob/main/DS3_611_BFS15/611%5BBFS%5D%5BG5%5DDSLR_9019_py.py)
