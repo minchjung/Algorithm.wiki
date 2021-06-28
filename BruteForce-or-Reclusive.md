@@ -1,8 +1,9 @@
 # 📁 530 S1 14225 -백준(BOJ) 14225 부분수열의 합 
-### 🧾 문제 요약  [전체링크](https://www.acmicpc.net/problem/14225) 
+### 🧾 문제 요약   
 > 수열이 주어지는데, 해당 수열의 부분 집합으로 수열의 합을 나타낼때     
 > 나타낼 수 없는 가장 작은 수를 구하는 것.  
 > (BackTracking)으로 풀이 하려는데  (결국 DP 와 DFS의 이상한 짬뽕 형태로..)
+>[__전체링크__](https://www.acmicpc.net/problem/14225)
 ### 🔒  issue1   
 ```python 
 S = list(map(int, input().split()))
