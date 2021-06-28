@@ -5,54 +5,18 @@ import sys
 board = [ [1,1,1],[0,1,0],[0,0,1] ]
 N = 3 ; 
 idx= 0 ; 
-for k in range(N*N-1):
+for k in range(N*N-1): # N*N을 모두 돌리는 범위 (굳이.. 1>>n 으로 잡을필요가 있을까 싶다.)
     for col in range(N):
         for row in range(N): 
             idx += 1 
             # print("count=", idx, (1<<row), k, (1<<row)&k)
-            if (1<<row)&k : 
+            if (1<<row)&k : # 여기가 비트연산이 필요한 핵심 부분 
+                               # 아래 결과문을 참조하면 쉽게 이해할 수 있다.
                 print("True=[%d][%d]"%(row, col))
             else : 
                 print("False=[%d][%d]"%(row, col))
         print()
-```
-```python
-# 711[Greedy][G1]동전 뒤집기_1285_py 
-from collections import deque    
-import sys 
 
-N = int(sys.stdin.readline().strip())
-board=[]
-col = [[0]*(N) for _ in range(N)] 
-
-for i in range(N): 
-    board.append( list(sys.stdin.readline().strip())) 
-    for row, coin in enumerate(board[i]): 
-        if coin == 'T' :
-            col[row][i] = 'T'
-        else : 
-            col[row][i] = 'H'
-
-ans = N*N
-for i in range(N) : 
-    tot = 0 
-    revTot = 0 
-    for j in range(N):
-        colT = col[j].count('T')
-        colH = col[j].count('H')
-        minTem = min(colT, colH)
-
-        if board[i][j] == 'T' : 
-            colT -= 1
-            colH += 1
-        else : 
-            colT += 1
-            colH -= 1  
-        rev_minTem = min(colT, colH)
-        tot += minTem 
-        revTot += rev_minTem 
-    ans=min(ans, min(tot,revTot))
-print(ans)
 ```
 ```python
 # * 바뀜 표시
