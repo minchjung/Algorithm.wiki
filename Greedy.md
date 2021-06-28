@@ -1,3 +1,21 @@
+```python 
+from collections import deque    
+import sys 
+
+board = [ [1,1,1],[0,1,0],[0,0,1] ]
+N = 3 ; 
+idx= 0 ; 
+for k in range(N*N-1):
+    for col in range(N):
+        for row in range(N): 
+            idx += 1 
+            # print("count=", idx, (1<<row), k, (1<<row)&k)
+            if (1<<row)&k : 
+                print("True=[%d][%d]"%(row, col))
+            else : 
+                print("False=[%d][%d]"%(row, col))
+        print()
+```
 ```python
 # 711[Greedy][G1]동전 뒤집기_1285_py 
 from collections import deque    
