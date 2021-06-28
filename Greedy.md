@@ -85,4 +85,4 @@ def goCheck(culTo_change):
 >  
 ## :key: Soln2  
 > 비트연산 로직은 아래를 참조   
-> [비트연산 결과 참조]() 
+> [비트연산 결과 참조](https://github.com/minchjung/Algorithm/wiki/BitMask) 
