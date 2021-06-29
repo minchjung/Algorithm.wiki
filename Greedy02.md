@@ -112,11 +112,13 @@ for bagWeight in bag :
 print(price)
 
 ```
+시간 초과 진짜 어쩔거니..
+
 ### 🔑 Soln3   
 ```py
 
 ```
-왜 안되니? ,,,;;; 
+
 
 
 ## 🖖 참고1 
