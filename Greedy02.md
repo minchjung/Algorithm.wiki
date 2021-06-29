@@ -1,133 +1,99 @@
-# 📁 711 Greedy G2 1202 -백준(BOJ) 보석 도둑 
-### 🧾 문제 요약   
+# 📁 711 Greedy G1 1285-백준(BOJ) 동전 뒤집기
+## 🧾 문제 요약 
+* N제곱의 정사각 행렬에 동전이 놓여져있다.  
+동전은 앞뒤로 구분되고,
+이를 뒤집을 수 있는 방식이 있다    
+행을 선택해 모두 뒤집거나   
+열을 선택해 모두 뒤집을 수 있다.    
+행 과 열을 몇번 뒤집는 제한은 없다.   
+어떻게든 조합해 주어진 행렬에서    
+최소가 되는 뒷면 개수를 답으로 출력한다.     
+[__전체링크__](https://www.acmicpc.net/problem/1285)  
+## 🔒 Issue1  
+* 처음에 뒤집을 수 있는 모든 행렬의 조합을 생각하다가 실패    
+조합은 할 수 있지만       
+언제 어떤걸 뒤집고 안뒤집는지 행과 열 방향으로 모두 조회하는게    
+거의 불가능한 것 처럼 느껴졌다.   
 
-### 🔒  issue1   
+## 🔑 Soln1
+* 구글링을 통해 한 방향을 정해서 나머지는 반대로 계산하고    
+최소값을 하나씩 얻고들 있었다.    
+~~거의 모두가 비트마스크로 조합 구현을 ..~~
+[__참조 출저__](https://verybutter.tistory.com/129)
+
+## 🖖 풀이 로직 
+  1. 행과 열 중에 하나를 정해서 바꿀 수 있는 모든 조합을 생성.     
+      (여기서 열을 조합) 
+  2. 케이스 마다 board 를 전부 순회한다.     
+  3. 바꿔야될 순서면 해당 열을 뒤집는데
+  4. 열을 먼저 뒤집지 않고 순회할 때마다 해당 지점에서 동전이  > 뀌어야할 케이스 인지 체크하고 바꾼다 ~~아니면 그대로~~ 
+  5. T(뒷면) 카운트 
+  6. 위의 4번 값은, 하나의 행에서 열 기준으로 T 를 모두 카운트 > 한것. 
+  7. 열을 모두 다 순회 했을때,  
+  8. 행이 바뀐 케이스를 쉽게 (N-cnt)로 비교해 볼 수 있다.
+  9. 모든 조합에 대해 얻어진 최소값들을 매번 update해서 저장함.
+  10. 마지막까지 모두 돌리고 최종 답을 출력.  
+
+## 🖖 풀이 코드
+
 ```py
-import sys 
-
-N, K = map(int, sys.stdin.readline().split())
-
-diaStack = []
-bagStack = [] 
-for _ in range(N):
-    a, b = map(int, sys.stdin.readline().split())
-    diaStack.append([b,a])
-for _ in range(K): 
-    bagStack.append(int(sys.stdin.readline().strip()))
-
-diaStack.sort()
-bagStack.sort(reverse=True)
-price = 0 
-
-while diaStack :
-    diaPrice,diaWeigh = diaStack.pop() 
-    if not bagStack : break 
-    if diaWeigh <= bagStack[-1]: 
-        bagStack.pop()
-        price += diaPrice
-print(price)
+for i in range(N): 
+    for combination in list(combinations(numList,i+1)) : 
+        ans = min(ans, goCheck(combination))
+print(ans)
 ```
-  오름차순 정렬하면 stack으로 뒤에서 pop()해서 쓸 수 있다.     
-  그래서 보물은 가격순으로    
-  가방은 무게순 내림차순으로 해서    
-  보물은 가장 비싼 순서대로 뽑고   
-  이 보물이 무게가 가장 작은 가방에 담겨지는지 순서대로 확인했다.    
-  담기면 가방도 pop()해서 빼낸다.   
-  보물을 모두 확인할때 까지 while 돌린다.     
-  7% 오류 ..   
-
-### 🔑 Soln1    
+* 바꿔야할 열의 모든 조합의 케이스를 구성해서  
+하나씩 `goCheck`으로 넘겨 준다.  
+ 
 ```py
-while diaStack :
-    diaPrice,diaWeight = diaStack.pop() 
-    if not bagStack : break
-    for i in range( len(bagStack) ) : 
-        if vis[i] : continue  
-        if bagStack[i] < diaWeight : continue 
-        vis[i] = True
-        price+= diaPrice 
-        break
-print(price)
+def goCheck(culTo_change):
+    global N 
+    status=[False]*(N+1)
+    tot = 0 
+    for row in culTo_change : 
+        status[row] =True
 ```
- 바보..  
- 제일 비싼 보석이 제일 가벼운 가방   
- (__stack 최상단__)에 안들어가면      
- 보물은 pop() 상태로 버려지고 있다..        
- 그래서 가방 __방문__ 체크를 만들면        
- 해결 되는데 __시간초과__ 뜬다.  
-### 🔒 issue2 
+* `status` 리스트를 둬서 조합으로 넘어온 열 인덱스를  
+바꿔야 할 인덱스라고 표시해 준다. `True`
 ```py
-
-```
-보석과 가방의 최대 갯수는 30만    
-보석 30만개 들고 가방 30만개를 조회 하면      
-__30만 제곱__ 으로  __90억__.     
-__제한 시간 1초로__ 터무늬 없다ㅠ    
-### 🔑 Soln2   
-```py
-
-```
-우선 드는 생각은 제일 처음 했던 대로 bag에서도   
-사용한 가방을 pop해서 보물 한개 검사 할때마다  
-그 횟수를 점진적으로 줄여줘야 한다 생각했다.    
-그럴려면 Stack은 절대 안되고 Linked-List 형태인   
-큐가 당연히 필요    
-게다가, 가방은 제일 작은 무게 부터 검사해야 하기 때문에  
-우선 순위 Q가 그래서 필요하다.  
-그런데, 우선순위 Q를 가방으로 두면 가방을 조회할때 문제가 생긴다.  
-보물을 pop()해서 가방을 조회하고 가방도 pop() 하려면  
-Linked List로 불가능하다 . 
-  
-예를 들어   
-제일 값 비싼 보물의 무게가 제일 가벼운 가방에 담기지 않고      
-제일 무거운 가방에 담긴다고 가정하면      
-가방을 모두 pop()하고 다시 모두 주워 담아줘야 하기 때문에      
-그냥 리스트 조회 하는것만 못하다  
-
-### 🔒 issue3 
-```py
-N, K = map(int, sys.stdin.readline().split())
-diaStack = []
-bag = []
-vis = [False]*(N+1)
-
-for _ in range(N):
-    a, b = map(int, sys.stdin.readline().split())
-    diaStack.append([b,a])
-for _ in range(K):
-    # heapq.heappush(bags, int(sys.stdin.readline().strip()) )
-    bag.append(int(sys.stdin.readline().strip()))
-
-price = 0 
-for bagWeight in bag : 
-    bagQ = []
-    for i in range(N): 
-        if vis[i] : continue
-        if bagWeight < diaStack[i][1] : continue   
-        heapq.heappush(bagQ, [-diaStack[i][0],i])
-    if bagQ : 
-        diaPrice, diaIdx = heapq.heappop(bagQ) 
-        price -= diaPrice
-        vis[diaIdx] = True
-print(price)
-
-```
-sort 내장 함수 시간 복잡도가 최대 O(Nlog(N))이라  
-sort를 초기에 하지 않고..아예 쌩으로 bag 부터 뽑아서  
-가방에 담을 수 있는 모든 다이아를 담는다.. 
-담을때  가격 최대힙으로 넣고 인덱스 정보도 같이 넣어줘서    
-그나마 vis를 걸어두고 이미 구한 최적의 해[다이아]는   
-다음번에 걸러서 그나마 시간을 좀 아껴보자   
-했는데..
-
-시간 초과 진짜 어쩔거니..
-늪에 빠진다..
-### 🔑 Soln3   
-```py
-
+    for i in range(N):
+        cnt=0
+        for j in range(N): 
+            cur = board[i][j]
+            if status[j] : 
+                if cur == 'T': cur ='H'
+                else : cur = 'T'
+            if cur == 'T' : cnt+=1
+        tot += min(cnt, N-cnt)
+    return(tot)
 ```
 
+* board 행렬을 모두 순회 하고  
+status를 단순 조회하여  
+지금 동전이 뒤집어 져야 하는지 알아본다.  
+해당 row 에서 열을 모두 순회하며  
+`T`뒷면 카운트한다.  
+행을 바꾸는 과정을 N-cnt로 알아보고  
+안바꿨을때와 비교해서  
+작은값을 선택해 준다 
+각 행마다 얻어진 최적의 cnt 값을    
+누적으로 계산해 저장하고 `tot += min(cnt, N-cnt)`   
+그렇게 return 된 값을 전체적으로 비교해  
+최소값만을 계속 update해 저장해 준다.  
+`ans=min(ans, goCheck(combination))`  
 
+## 🔒 Issue2 
+* 위 과정은  
+조합을 따로 생성. 또 이를 Check 하기 위한    
+참조 리스트를 각각 만들어서 행렬을 탐색한다      
+비트 연산은 참조 와 조합을 따로 생성해줄 필요 없이    
+행 또는 열 (<-이것도 둘중 하나임)의 가능한 모든 조합을  
+이중 for문 내에서 
+구성할 수 있다.   
 
-## 🖖 참고1 
-> 
+## 🔑 Soln2  
+*  비트마스크 로직은 아래를 참조   
+ [__비트마스크__](https://github.com/minchjung/Algorithm/wiki/BitMask)   
+
+## 
+[__SourceCode__](https://github.com/minchjung/Algorithm/blob/main/DS3_711Greedy07/py2.py)  
