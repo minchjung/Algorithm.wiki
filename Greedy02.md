@@ -38,12 +38,25 @@ print(price)
 
 ### 🔑 Soln1    
 ```py
+while diaStack :
+    diaPrice,diaWeight = diaStack.pop() 
+    if not bagStack : break
+    for i in range( len(bagStack) ) : 
+        if vis[i] : continue  
+        if bagStack[i] < diaWeight : continue 
+        vis[i] = True
+        price+= diaPrice 
+        break
+print(price)
 ```
  바보..  
- 제일 비싼 보석이 제일 가벼운 가방에 안들어가면  
- 나는 그 가방을 날려서 버리고 있다..   
+ 제일 비싼 보석이 제일 가벼운 가방에 안들어가면    
+ 나는 그 가방을 날려서 버리고 있다..      
+ 그래서 가방 방문록을 만들서 체크하게 하면   
+ 해결 되는데 시간초과 뜬다.  
 ### 🔒 issue2 
 ```py
+
 ```
 ### 🔑 Soln2   
 ```py
