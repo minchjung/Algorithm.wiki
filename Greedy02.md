@@ -83,5 +83,41 @@ Linked List로 불가능하다 .
 제일 무거운 가방에 담긴다고 가정하면      
 가방을 모두 pop()하고 다시 모두 주워 담아줘야 하기 때문에      
 그냥 리스트 조회 하는것만 못하다  
+
+### 🔒 issue3 
+```py
+N, K = map(int, sys.stdin.readline().split())
+diaStack = []
+bag = []
+vis = [False]*(N+1)
+
+for _ in range(N):
+    a, b = map(int, sys.stdin.readline().split())
+    diaStack.append([b,a])
+for _ in range(K):
+    # heapq.heappush(bags, int(sys.stdin.readline().strip()) )
+    bag.append(int(sys.stdin.readline().strip()))
+
+price = 0 
+for bagWeight in bag : 
+    bagQ = []
+    for i in range(N): 
+        if vis[i] : continue
+        if bagWeight < diaStack[i][1] : continue   
+        heapq.heappush(bagQ, [-diaStack[i][0],i])
+    if bagQ : 
+        diaPrice, diaIdx = heapq.heappop(bagQ) 
+        price -= diaPrice
+        vis[diaIdx] = True
+print(price)
+
+```
+### 🔑 Soln3   
+```py
+
+```
+왜 안되니? ,,,;;; 
+
+
 ## 🖖 참고1 
 > 
