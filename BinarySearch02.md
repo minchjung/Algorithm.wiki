@@ -25,17 +25,17 @@ int main(){
         cin >> arrK[i];
     sort(arrK,arrK + K);
     end = arrK[K-1];
-    while (start <= end){
+    while (start <= end){ // 역전 되거나 [!!같을 때!! 중요!!]  
         long long cnt= 0 ; 
         long long mid = (start + end) / 2 ; // 중간 값 설정 
 
         for(int i=0; i<K; i++)
             cnt += (arrK[i]/mid);
         
-        if(cnt >= N)  start = mid+1;
+        if(cnt >= N)  start = mid+1; //갯수가 목표개 N을 넘거나 [!!같을때!! 중요!!] 
         else  end = mid-1; 
     }
-    cout << end; 
+    cout << end; // 그 때 end값이 최대 길이 
 }
 ```
 
