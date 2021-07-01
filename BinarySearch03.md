@@ -2,7 +2,7 @@
 ## 🧾 문제  
 [__전체링크__](https://www.acmicpc.net/problem/1654)  
 [__Source Code__](https://github.com/minchjung/Algorithm/blob/main/DS3_820_BinarySearch03_cpp/main.cpp)   
-[BOJ 1654, BinarySearch02 와 동일](https://github.com/minchjung/Algorithm/wiki/BinarySearch02)  
+[__BOJ 1654__, __BinarySearch02 와 동일__](https://github.com/minchjung/Algorithm/wiki/BinarySearch02)  
 
 ## ☝️ 풀이 로직 
     1. 시작=1, 끝 = input 최대값       
