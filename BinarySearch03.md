@@ -2,8 +2,9 @@
 ## 🧾 문제  
 [__전체링크__](https://www.acmicpc.net/problem/1654)  
 [__Source Code__](https://github.com/minchjung/Algorithm/blob/main/DS3_820_BinarySearch03_cpp/main.cpp)   
-## 🖖 풀이 로직 
+[BOJ 1654, BinarySearch02 와 동일](https://github.com/minchjung/Algorithm/wiki/BinarySearch02)  
 
+## 🖖 풀이 로직 
     1. 시작=1, 끝 = input 최대값       
     2. 시작~ 끝의 mid값으로 이진 트리 탐색    
     3. target 보다 클때는 오른쪽(큰쪽) 탐색   
