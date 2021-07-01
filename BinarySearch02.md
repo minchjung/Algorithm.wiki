@@ -2,7 +2,6 @@
 ## 🧾 문제  
 [__전체링크__](https://www.acmicpc.net/problem/1654)  
 [__Source Code__](https://github.com/minchjung/Algorithm/blob/main/DS3_820_BinarySearch02_cpp/main.cpp)   
-
 ## 🖖 풀이 로직 
     1. 시작=1, 끝 = 최대값 2^31 -1    
     2. 시작~ 끝의 mid값으로해 이진 트리로 탐색 (퀵sort) 
