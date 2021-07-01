@@ -24,19 +24,19 @@ int main(){
 
     cin >> N >> M ;
     for (int i =0 ; i < N; i++)
-        cin >> arrN[i];   
-    end = *max_element(arrN, arrN + N);
+        cin >> arrN[i];   // arrN 나무 키 (다음번 !! getline 활용 )
+    end = *max_element(arrN, arrN + N); // (나무 중 가장 높은 키를 이진 트리 end값으로 설정)
 
     while(start <= end){
-        long long cm = 0 ; 
-        long long mid = (start + end)/2; 
+        long long cm = 0 ; // 현재 톱 높이=mid 에서 얻을 수 있는 나무cm를 Init 
+        long long mid = (start + end)/2;  // 톱 높이 
 
         for(int i = 0 ; i < N; i++){
             if(arrN[i] - mid >=0 ) 
-                cm += (arrN[i]- mid); 
+                cm += (arrN[i]- mid);  // 모든 나무를 순회해서 얻을 수 있는 나무 길이를 얻고 
         }
-        if(cm >= M) start = mid + 1; 
-        else end = mid - 1;
+        if(cm >= M) start = mid + 1;  // 원하는 목표 나무 길이 보다 넘거나 같으면, 더 큰 쪽으로 트리를 바꾼다
+        else end = mid - 1; // 목표 길이에 못 미치면, 더 작은 쪽으로 트리를 바꾼다. (해가 없는 경우가 없기 때문에 여기에 등호를 넣으면 안된다)
     }
     cout << end; 
 
