@@ -1,5 +1,5 @@
 # 📁 800 Quick Sort S4 10815-백준(BOJ) 숫자 카드
-## 🧾 문제 요약 
+## 🧾 문제 
 [전체 문제](https://www.acmicpc.net/problem/10815)   
 [__Source Code__](https://github.com/minchjung/Algorithm/blob/main/DS3_800_DivdeConquer_Sorting_01/py.py)     
 ## 🔑 Soln py
