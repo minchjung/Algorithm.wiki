@@ -15,11 +15,48 @@
 
 ## 🔒 Issue1  
 * ans 변수를 따로 두고   
-* max 없데이트를 생각했는데     
-* 반대로 위에서 내려오는 형태로 마지막 Sorting을 하게되면 min 업데이트가 해가 된다.        
-* 그리고, 결국 mid가 딱 떨어질때 해를 가지면 
-* 같다 조건을어 디에 거냐 따라 또 답이 틀리다.     
-* ans 자꾸 한끝차이로 답이 차이가 나기 때문에 계속 틀린답이 나오게 됨   
+* max 없데이트를 생각했는데
+* 마지막 Search 와 그 전의 해의 값에 따라 변동되게 된다.       
+* 위에서 내려오는 형태로 마지막 Sorting을 하게되면 min 업데이트가 해가 된다.        
+* 같다 조건을 어디에 두냐에 따라 또 답이 틀리다.     
+* 조건을 계속 걸다가... 도움을 받았다 ㅠ  
+* [참조](https://js1jj2sk3.tistory.com/65)  
+
+```cpp
+while (start <= end){
+        long long cnt= 0 ; 
+        long long mid = (start + end) / 2 ; // 중간 값 설정 
+
+        for(int i=0; i<K; i++)
+            cnt += (arrK[i]/mid);
+        ans = min(ans,mid);
+        if(cnt > N)  start = mid+1; // <-- 같다 조건이 없으면 떨어질때 값에서 오류가 남 
+                                    
+        else  end = mid-1; 
+    }
+    cout << end; 
+```
+
 
 ## 🔑 Soln1
-* Start 와 End 가 역전될때 Loop을 빠져 나오에도록 했기에,   
+* Start 와 End 가 역전될때 Loop을 빠져 나오도록 했기에,  
+* 최종해는 항상 더 작은 쪽에서 마지막 Search를 하게 된다.  
+* 따라서 마지막 해로 그 전 상태의 최대값을 가지는 End를 
+* 답으로 설정하면 된다.
+* 조건문으로 서치 조건을 바꿀때 ans라는 변수에 저장해도 되지만,  
+* 위 로직을 알면 따로 변수둘 필요없이 End값을 return 해주면 됨.  
+```cpp
+while (start <= end){
+        long long cnt= 0 ; 
+        long long mid = (start + end) / 2 ; // 중간 값 설정 
+
+        for(int i=0; i<K; i++)
+            cnt += (arrK[i]/mid);
+        
+        if(cnt >= N)  start = mid+1; // <-- 같다 조건이 없으면 떨어질때 값에서 오류가 남 
+                                    // <-- while 조건과 이 부분 조건의 일치성이 답을 고르는 핵심
+        else  end = mid-1; 
+    }
+    cout << end; 
+```
+   
