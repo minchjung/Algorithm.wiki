@@ -92,7 +92,8 @@ status를 단순 조회하여
 구성할 수 있다.   
 
 ## 🔑 Soln2  
-*  비트마스크 로직은 아래를 참조   
+*  비트마스크 로직은 아래를 참조    
+*  비트마스크 에서는 row를 조합해 바꾸고 col을 먼저 카운트 하는 방식!!   
  [__비트마스크__](https://github.com/minchjung/Algorithm/wiki/BitMask)   
 
 ## 
