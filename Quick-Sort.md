@@ -1,8 +1,8 @@
 # 📁 800 Quick Sort S4 10815-백준(BOJ) 숫자 카드
 ## 🧾 문제 요약 
-[__전체 문제__](https://www.acmicpc.net/problem/10815)   
+[전체 문제](https://www.acmicpc.net/problem/10815)   
 [__Source Code__](https://github.com/minchjung/Algorithm/blob/main/DS3_800_DivdeConquer_Sorting_01/py.py)     
-## ✋ 풀이 코드 
+## 🔑 Soln py
 ```py
 n  = int(input())
 sang = list(map(int,input().split())) 
