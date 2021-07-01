@@ -86,7 +86,7 @@ while (start <= end){
 ```
 ## 🖖 참고  
 동일한 로직의 문제를 한번 더 풀어 봄.    
-범위 와 등호에 대한 개념을 다시 살펴 볼 수 있었고,   
-Quick Sort, Binary Search  
-기본기를 다지기 좋은 예제로  좋은 것 같다. 
-[BOJ 나무 자르기](https://github.com/minchjung/Algorithm/wiki/BinarySearch03)   
+범위 와 등호에 대한 개념을 다시 살펴 볼 수 있었고,     
+Quick Sort, Binary Search    
+기본기를 다지기 좋은 예제로  좋은 것 같다.   
+[__BOJ 나무 자르기__](https://github.com/minchjung/Algorithm/wiki/BinarySearch03)   
