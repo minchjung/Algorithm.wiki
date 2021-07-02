@@ -5,7 +5,7 @@
 [__BOJ 1654__, __BinarySearch02 와 동일__](https://github.com/minchjung/Algorithm/wiki/BinarySearch02)  
 
 ## ☝️ 풀이 로직 
-    1. 시작=1, 끝 = input 최대값       
+    1. 시작=0, 끝 = input 최대값       
     2. 시작~ 끝의 mid값으로 이진 트리 탐색    
     3. target 보다 클때는 오른쪽(큰쪽) 탐색   
     4. target 보다 작을때 왼쪽(작은쪽) 탐색  
