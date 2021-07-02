@@ -9,7 +9,7 @@
     2. 시작~ 끝의 mid값으로 이진 트리 탐색    
     3. target 보다 클때는 오른쪽(큰쪽) 탐색   
     4. target 보다 작을때 왼쪽(작은쪽) 탐색  
-    5. Loop 나오는 start end 역전 point에서 최대값 end   
+    5. Loop 나오는 start end 역전 point에서 end가 최대해가 됨    
     (등호 관계 조심)     
 ## ✌️ 풀이 코드 C++
 ```cpp
