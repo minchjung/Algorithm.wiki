@@ -1,6 +1,5 @@
+## 🔒 issue
 ``` py
-import sys 
-
 string  = list(sys.stdin.readline().strip()) 
 bomb =  sys.stdin.readline().strip() 
 N = len(bomb) 
@@ -27,7 +26,7 @@ else : # 아니면
         ans += s ;
     print(ans)
 ``` 
-## 🔒 issue
+
 시간 초과 ... ;;   
 문자열을 stack에 하나씩 넣으면서     
 검사시 다시 pop 하고    
