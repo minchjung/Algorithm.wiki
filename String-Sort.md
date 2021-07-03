@@ -61,7 +61,7 @@ for i, s in enumerate(string) :
 왜 이런 생각을 했을까.. 
 그래봤자  
 최장 case 는 
-36(2*27777) = 무한대  
+36^(2*27777) = 무한대  
 
 ## Soln for both
 당연히 C++로 해야겠다..  가??      
