@@ -128,6 +128,6 @@ int main() {
 	cout << (str[0] ? str : "FRULA");
 }
 ```
-[__참조__](https://www.acmicpc.net/source/17586206)  
+[__참조__](https://www.acmicpc.net/source/24870813)  
   
 
