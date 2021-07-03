@@ -91,5 +91,35 @@ if 검사 문자열 in 문자열List[슬라이싱] 등등 => 빠르다
 pop() 조회 등의 선형 복잡도 보다 빠르다     
 [참조](https://mytodays.tistory.com/23)  
 
+## 🔑  Soln for CPP 
+
+```cpp
+#include <stdio.h>
+int idx ,st,bt,i, x, l,h,f;
+char bf[1000040], b[40], s[1000005];
+int main() {
+	fread(bf, 1, 1000040, stdin);
+	do{s[st++] = bf[idx++];} while (s[st - 1] != '\n');
+	s[st - 1] = 0;
+	do {b[bt++] = bf[idx++];} while (b[bt - 1] != '\n');
+	l = bt - 1;
+	for (; s[i]; i++, x++) {
+		s[x] = s[i];
+		if (s[x] == b[l - 1]) {
+			h = 0, f = 1;
+			for (h = 1; h < l; h++) {
+				if (s[x - h] != b[l - h - 1]) {
+					f = 0;
+					break;
+				}
+			}
+			if (f)x -= l;
+		}
+	}
+	s[x] = '\0';
+	printf("%s", x ? s : "FRULA");
+}
+```
+[__참조__](https://www.acmicpc.net/source/17586206)  
   
 
