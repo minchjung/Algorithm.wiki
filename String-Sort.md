@@ -89,7 +89,7 @@ if 검사 문자열 in 문자열List[슬라이싱] 등등 => 빠르다
 순차적 리스트 추출 또는 조회는  
 슬라이싱으로 O(NlogN)으로 선형 복잡도로  
 pop() 조회 등의 선형 복잡도 보다 빠르다     
-[참조](https://mytodays.tistory.com/23)  
+[__참조__](https://mytodays.tistory.com/23)  
 
 ## 🔑  Soln for CPP 
 
