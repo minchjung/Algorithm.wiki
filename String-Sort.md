@@ -64,8 +64,24 @@ for i, s in enumerate(string) :
 36^(2*27777) = 무한대  
 
 ## Soln for both
+```py
+string  = list(sys.stdin.readline().strip()) 
+bomb =  sys.stdin.readline().strip() 
+N = len(bomb) 
+stack = [] 
+
+for s in string : 
+    stack.append(s) # stack 하나씩 push
+    if s == bomb[-1] and ''.join(stack[-N::]) == bomb : del stack[-N::]  
+     # join 과 list Slicing !!! 활용 !! 
+    
+if stack : print(''.join(stack))
+else : print("FRULA")
+```
+
 당연히 C++로 해야겠다..  가??      
 문자열 처리는 파이썬이 꾀 효율적인데   
 난 뭘 하고 있나 라는 생각이 ㅠ  
+
   
 
