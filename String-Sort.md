@@ -96,29 +96,36 @@ pop() 조회 등의 선형 복잡도 보다 빠르다
 
 ```cpp
 #include <stdio.h>
-int idx ,st,bt,i, x, l,h,f;
-char bf[1000040], b[40], s[1000005];
+using namespace std;
+
+char str[1000001];
+char delim[37];
+int rIndex = 0;
+int mIndex = 0;
+
 int main() {
-	fread(bf, 1, 1000040, stdin);
-	do{s[st++] = bf[idx++];} while (s[st - 1] != '\n');
-	s[st - 1] = 0;
-	do {b[bt++] = bf[idx++];} while (b[bt - 1] != '\n');
-	l = bt - 1;
-	for (; s[i]; i++, x++) {
-		s[x] = s[i];
-		if (s[x] == b[l - 1]) {
-			h = 0, f = 1;
-			for (h = 1; h < l; h++) {
-				if (s[x - h] != b[l - h - 1]) {
-					f = 0;
-					break;
-				}
-			}
-			if (f)x -= l;
+	ios_base::sync_with_stdio(0),cin.tie(0);
+	cin >> str;
+	cin >> delim;
+
+	int len_str = strlen(str);
+	int len_delim = strlen(delim);
+	int matches;
+
+	while(mIndex < len_str) {
+		str[rIndex] = str[mIndex];
+		matches = 0;
+		for (int i = 0; i < len_delim; i++) {
+			if (rIndex - i < 0) break;
+			if (str[rIndex - i] != delim[len_delim - i - 1]) break;			
+			matches++;
 		}
+		if (matches == len_delim) rIndex -= len_delim;
+		rIndex++;
+		mIndex++;
 	}
-	s[x] = '\0';
-	printf("%s", x ? s : "FRULA");
+	str[rIndex] = '\0';
+	cout << (str[0] ? str : "FRULA");
 }
 ```
 [__참조__](https://www.acmicpc.net/source/17586206)  
