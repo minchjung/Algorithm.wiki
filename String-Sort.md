@@ -14,11 +14,11 @@ for i, s in enumerate(string) :
         while(stack ) : # stack 존재 하면 
             tem = stack.pop() +tem # 뒤로 pop해서 문자열을 tem에 저장
             cnt+=1  
-            if(cnt == N ): # 폭발 문자열 길이 만큼 pop()하면 검사 
-                if (tem == bomb) : break  # 폭발 문자열이면 그냥 break (pop되서 이미 날라가 있는 폭발 문자열)
-                for t in tem : 
-                    stack.append(t)  # 그게 아니면 다시 주워 담아준다 
-                break  # either way you have to break the loop 
+            if(cnt == N ): # 폭발 문자열 길이 만큼 pop()하면 아래 체크 
+                if (tem == bomb) : break  # 그게 폭발 문자열이면 그냥 break
+                for t in tem : # 그게 아니면 다시 주워 담아준다 
+                    stack.append(t)  
+                break  # either way you have to break the loop since it meets all required length   
 
 if not stack : print("FRULA") # 모두 pop되서 stack empty면 답으로 "FRULA" 출력
 else : # 아니면 
