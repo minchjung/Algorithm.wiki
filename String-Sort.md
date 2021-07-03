@@ -63,7 +63,7 @@ for i, s in enumerate(string) :
 최장 case 는 
 36^(2*27777) = 무한대  
 
-## Soln for both
+## 🔑  Soln for both
 ```py
 string  = list(sys.stdin.readline().strip()) 
 bomb =  sys.stdin.readline().strip() 
