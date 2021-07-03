@@ -1,4 +1,4 @@
-## 🔒 issue
+## 🔒 issue1
 ``` py
 string  = list(sys.stdin.readline().strip()) 
 bomb =  sys.stdin.readline().strip() 
@@ -36,6 +36,9 @@ else : # 아니면
 36번 push -> 36번 pop -> 36 push 를 대충 계산하면  
 (36)^(3 * 2777)  = 무한대..   
 
+
+## 🔒 issue2
+
 ```py
 for i, s in enumerate(string) :
     stack.append(s)    
@@ -55,7 +58,6 @@ for i, s in enumerate(string) :
             bombCnt += 1*N
 
 ```
-## 🔒 issue2
 그러면 날려야 될때만 pop 해서 날리자   
 왜 이런 생각을 했을까.. 
 그래봤자  
