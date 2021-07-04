@@ -67,6 +67,6 @@ for idx, num in enumerate(ref):
 > 풀이를 구글해 보면 비트마스크 연산의 대표적 예제라고 하면서 다들 풀고 있다.  
 > 뭔지 모르것다 ㅠ  
 > 다음에 알아보자 비트마스크!    
-[비트마스크](https://github.com/minchjung/Algorithm/wiki/BitMask)       
+👉 [__비트마스크__](https://github.com/minchjung/Algorithm/wiki/BitMask)       
  
 [__Source Code__](https://github.com/minchjung/Algorithm/blob/main/DS2_530Reculsive09_py/S1_14225.py)
