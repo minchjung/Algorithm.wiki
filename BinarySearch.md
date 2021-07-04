@@ -70,6 +70,4 @@ int main() {
   그냥 단순 계산인 몫, 나머지 값들로  구는데,
   조건이 난무 한다 ㅠ 
 
-## 🔑 Soln1
-* Binary Search 시도 
-  [Link]()
+  
