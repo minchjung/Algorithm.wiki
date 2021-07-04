@@ -11,7 +11,7 @@ ref = [False]*(max(S)*2+1)
 ```
 >  위와 같이 __메모 참조 리스트의 max 길이__ 설정하는데 있어 오류를 범함.  
 >  주어진 수열의 최대값에 2배를 하면 넉넉하리라 생각했는데,   
->  Runtime error (index out of bounce)가 떴다.  
+>  Runtime error (index out of bounds)가 떴다.  
 
 ### 🔑 Soln1    
 ```python 
@@ -44,7 +44,7 @@ for idx, num in enumerate(ref):
         break
 ```
 > 그냥 index +1 값이 참조 숫자라 놓고 수정해 주면 해결된다.  
-> 0 무시하고 +1 잡아두고, __해당 숫자와 참조 index를 동일하게 두는 버릇이__ 있는데,  
+> 0 무시후 +1 잡아두고, __해당 숫자와 참조 index를 동일하게 두는 버릇이__ 있는데,  
 > __한번더 생각__ 할 여지가 있다는것! 명심하자    
 
 ### 🖖 참고1 
@@ -66,7 +66,7 @@ for idx, num in enumerate(ref):
 ### 🖖 참고2
 > 풀이를 구글해 보면 비트마스크 연산의 대표적 예제라고 하면서 다들 풀고 있다.  
 > 뭔지 모르것다 ㅠ  
-> 다음에 알아보자 비트마스크!  
-  
+> 다음에 알아보자 비트마스크!    
+[비트마스크](https://github.com/minchjung/Algorithm/wiki/BitMask)       
  
 [__Source Code__](https://github.com/minchjung/Algorithm/blob/main/DS2_530Reculsive09_py/S1_14225.py)
