@@ -1,3 +1,8 @@
+# 550 DS V1 169968 - BOJ(백준) 차량 번호판1
+## 🧾 문제 
+[전체 문제](https://www.acmicpc.net/problem/16968)    
+ 
+## 🔑 Soln 전체 Source Code
 ```cpp
 #include<bits/stdc++.h>
 using namespace std; 
