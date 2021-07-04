@@ -68,7 +68,8 @@ int main() {
 * Binary Search 카테고리인데    
   이분탐색 하지 않고  
   그냥 단순 계산인 몫, 나머지 값들로  구는데,
-  조건이 난무 한다 ㅠ 
-  다음 문제에서 이를 해결해 보자 👉 [🔗 ](https://github.com/minchjung/Algorithm/wiki/BinarySearch02)
+  조건이 난무 한다 ㅠ   
+  다음 문제에서 이를 해결해 보자  
+ 👉 [🔗비트마스크 활용 이진트리 검색 ](https://github.com/minchjung/Algorithm/wiki/BinarySearch02)
 
   
