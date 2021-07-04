@@ -21,8 +21,8 @@
  3. Right before into that, vis[][] should be initialized  
  4. Queue, also.  
  5. Push [row, col, second] into Que from the case of combinations  
- 6. 초기 시간은 당연히 0을 잡아 넣어주고  
- 7. 중요한건 모두 q에 담고 그 때마다 q 와 vis 를 초기화 해야 한다.  
+ 6. When it's on first Que, Second = 0   
+ 7. Mind that you init Queue and Vist-List if it starts from new combination   
    
 
 ### Soln🤟 BFS 수행   
