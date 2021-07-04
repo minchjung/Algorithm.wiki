@@ -4,7 +4,8 @@
 ### Soln☝️  BFS 필요 값 set    
 1. `board[][]` 받을 때, 숫자로 주어지면 시간 기록이 헷갈리까 싶어 문자로 교체    
    (결론적으로 교체 하지 않아도 된다. vis 에서 처리하면 되기 때문 )  
-2. `vis[][]` 를 board와 같은 행렬로 set 하는데 매 조합 케이스 마다 새로 vis를 바꿔야 하기 때문에 미리 initialize 할 필요 없다. 
+2. `vis[][]` 를 board와 같은 행렬로 set 하는데  조합 케이스 마다   
+   새로 vis를 바꿔야 하기 때문에 미리 initialize 할 필요 없다. 
 3. `virSpot` 입력을 받을때 미리 바이러스가 있는 장소의 좌표를 저장해 둔다. 
 4. `dirX, dirY` BFS 필수품 상 하 좌 우 용 direction 배열을 row, col 로 set  
 5. input 받을때, 바이러스를 놓을 수 있는 자리를 empty spot로 바꿔서 board에 담아 준다. 
@@ -12,10 +13,14 @@
 ### Soln✌️ 조합 과 Queue준비 !! 
  1. `virSpot` 에 바이러스를 놓을 수 있는 모든 자리의 정보가 담겨 있다.  
  위 리스트로 실제 놓을 수 있는 바이러스 개수 만큼 조합을 짜준다.  
- 2. 매 조합의 케이스마 BFS 수행 
- 3. 그 전에 vis[][]을 모두 초기화하고  
- 4. 큐 도 초기화 한다.  
- 5. 큐에는 [row,col,sec] 을 push 해 바이러스의 좌표 와 시간을 넣어 준다.  
+ 2. 조합의 케이스마다 BFS 수행 
+  eg) 바이러스를 놓을 수 있는 자리 5개 중 3 자리를 고른다면,    
+     바이러스를 놓을 수 있는 3개의 자리가 10개의 케이스로 나뉜다.  
+     케이스 마다 BFS 탐색으로 최적의 해를 구한다.   
+     즉, 10번의 BFS를 수행하고, After every case, you update the minimum value 
+ 3. Right before into that, vis[][] should be initialized  
+ 4. Queue, also.  
+ 5. Push [row, col, second] into Que from the case of combinations  
  6. 초기 시간은 당연히 0을 잡아 넣어주고  
  7. 중요한건 모두 q에 담고 그 때마다 q 와 vis 를 초기화 해야 한다.  
    
