@@ -45,4 +45,5 @@ int main(){
 ```
 ## 🖖 참고  
 * CPP 배열내 요소의 최대값 
-`*max_element(arrN, arrN + N);`
+`*max_element(배열, 배열 + N);`  
+N =배열 size   
