@@ -66,7 +66,7 @@ while (start <= end){
 
 ## 🔑 Soln1
 * Start 와 End 가 역전될때 Loop을 빠져 나오도록 했기에,  
-* 따라서 마지막 해로 그 전 상태의 최대값을 가지는 End를 
+* 마지막 해로 그 전 상태의 최대값을 가지는 End를 
 * 답으로 설정하면 된다.
 * 조건문으로 서치 조건을 바꿀때 ans라는 변수에 저장해도 되지만,  
 * 위 로직을 알면 따로 변수둘 필요없이 End값을 return 해주면 됨.  
@@ -88,5 +88,5 @@ while (start <= end){
 동일한 로직의 문제를 한번 더 풀어 봄.    
 범위 와 등호에 대한 개념을 다시 살펴 볼 수 있었고,     
 Quick Sort, Binary Search    
-기본기를 다지기 좋은 예제로  좋은 것 같다.   
+기본기를 다지기 예제로  좋은 것 같다.   
 [__BOJ 나무 자르기__](https://github.com/minchjung/Algorithm/wiki/BinarySearch03)   
