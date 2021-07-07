@@ -1,0 +1,248 @@
+# 📁 1000 DP G5 12865-백준(BOJ) 평범한 배낭
+## 🧾 문제  
+[__전체링크__](https://www.acmicpc.net/problem/12865)  
+## ☝️ 시도1 
+
+모든 조합을 검색하고, 그 중 max 해를 얻으려고 시도.    
+그러면 시간 초과가 난다. 
+
+이 문제는 2차원 동적 계획법을 활용하는  
+전형적인 알고리즘 예제라고 한다.   
+이름도 KnapSack[0/1] algorithm  
+이라 한다.  
+
+블로그, 유투브등을 계속 봤는데 이해가 잘 안됬었는데  ㅠㅠ 자세하게 Top-down, Bottom-up 모두 칠판에 적어가며 써주는 유투브 영상을 보고  
+이해 할 수 있었다.   
+[참조 유투브](https://www.youtube.com/watch?v=xCbYmUPvc2Q)  
+
+## ✌️ 시도1 코드 C++
+```cpp
+#include<bits/stdc++.h>
+using namespace std; 
+
+vector<int> wei ;
+vector<int> val ;
+vector<int> vec ;  
+int N, K , W, V, ans=0 ;  
+
+int funcCombi(){
+    int tot = 0 ; 
+    do{ int tem = 0 ;
+        int temW = 0 ;
+        for(int i = 0 ; i < vec.size(); i++){
+            if( ! vec[i] ) continue ; 
+            tem += val[i] ;
+            temW += wei[i] ;
+            if (temW > K){
+                tem = 0 ;
+                temW = 0 ; 
+                break;
+            }
+        }
+        tot = max(tot, tem); 
+    }while(prev_permutation(vec.begin(), vec.end())) ; 
+    return tot; 
+}
+
+int main(){
+    cin >> N >> K ; 
+    for(int i = 0 ; i < N ; i++ ){
+        cin >> W >> V ; 
+        wei.push_back(W); 
+        val.push_back(V); 
+        vec.push_back(0) ;
+    }
+    for(int i = 0 ; i < N ; i++ ){
+        vec[i] = 1 ;
+        ans = max(ans, funcCombi()); 
+    }
+    cout << ans; 
+    return 0 ; 
+}  
+```
+## ☝️ 시도2
+
+DP임을 알고 부분해가 global 해가 될 수 있는   
+점화식을 생각해야 되는데.    
+이것도 그냥 모르는 상태로 하면  잘 못짜게 되고  
+시간 초과를 면하지 못했다. ㅠ        
+아래 코드는     
+
+Backtracking으로!    
+끝에 도달 하면 return 시키고  
+
+가방에 넣을 수 있으면 넣는 케이스로 node+1,  
+넣지 않는 케이스로 node+1 해주면서   
+backTracking 인자로 (탐색노드,현재 가방무게) 를    
+계속 재귀 인자로 담아준다.  
+
+재귀에서 최종 return 해온 값들의  
+max를 메모하는 방식으로 했는데.. 틀렸다가 나온다 ㅠ    
+
+```cpp
+#include<bits/stdc++.h>
+using namespace std; 
+
+vector<int> wei ;
+vector<int> val ;
+vector<int> vec ;  
+int N, K , W, V;  
+
+int knapsack(int node,int weight) {
+	if (node == N) return 0;
+	
+	int res = 0;
+	if (wei[node] <= weight) 
+		res = knapsack(node + 1, weight - wei[W])
+		+ val[node];
+	res = MAX(res, knapsack(node + 1, weight)); 
+	return res;
+}
+int main(){
+    cin >> N >> K ; 
+    for(int i = 0 ; i < N ; i++ ){
+        cin >> W >> V ; 
+        wei.push_back(W); 
+        val.push_back(V); 
+        vec.push_back(0) ;
+    }
+    cout << kapsack(0,K); 
+}  
+
+``` 
+## ☝️ 풀이 
+우선 dp 메모를 2차원으로 한다는것을 받아 들이고   
+부분 해가 최적의 해가 되야 한다면  
+부분 탐색에서 메모에 저장될 해의 값은  
+그 때의 최적의 해 max value 값이어야 한다. 
+
+그러면 1차적 탐색은 노드(물건)로 한고, 
+2차 탐색은 남는 탐색 조건 중 무게 밖에 없으니.  
+무게를 탐색 해 주는데    
+
+이때 가방의 무게를 0kg ~ 주어진 max kg 까지  
+2차원으로 탐색해 줘야 한다는 것이 결론이다.     
+
+느끼는 바로는   
+물건은 Fake 노드라는 느낌이 강하게 들고.  
+실제로 동적으로 Memozation을 탐색하고,  
+그 때마다 값을 변경해야 될 트리는   
+가방의 무게라는  생각이 들었다.  
+(Fake node라는게 1번 물건이  
+ 2번 물건 과 반드시 연결 되있지 않기 때문.)  
+
+물건이 노드라면  
+1번에서 2번으로 가도 되고 안가도 되는것.  
+또, 1번에서 3번도 가도 되고 안가도 된다.  
+즉, 물건 끼리는 느슨하게 연결되 있다.  
+
+로직은 물건마다 가방에 넣을 지 안 넣을지를  
+판별해야 하는데  이를 DP로 구현하고  
+DP의 메모할 트리 대상은 해당 물건에서  
+가방의 무게이다.  
+
+예를들어 1번 물건에서 2번으로 갈때,    
+2번을 Skip 할 건지, 2번을 담을건지  
+둘 중의 어느 값이 최적 해 인지 선택해야 한다.  
+이 선택을 어떻게 할지 물어 봐야할    
+동적 메모 리스트 = DP 가 존재 해야 하는데.  
+이 DP는 1번 물건에서  
+가방의 모든 가방의 무게에 대한   
+최적의 해를 가지고 있어야 한다.    
+
+그리고, 가방의 용량에 따라  
+무게가 동적으로 변할때 마다  
+DP에 그 값을 조회로 알아 보고  
+비교해서 최적의 해를 구하면 된다.  
+
+조금 더 자세히 예를 써보면  
+1번은 무게2kg, val=2, 가방용량=7kg  이라 하면  
+1번 물건에 대해 가방이 0kg, 1kg, 2kg, ... 7kg   
+일 때의 최적의 해를 기록해 주자면.    
+
+가방이 0 kg라면 무게 2kg인 1번 물건은  
+담지 못하기 때문에 해 = 0 이 되고  
+가방이 2 kg 부터 2라는 값을 가지게 된다.      
+
+dp[1번물건][가방의 무게case]는 ..  
+dp[1][0] = 0   
+dp[1][1] = 0   
+dp[1][2] = 2    
+dp[1][3] = 2    
+..   
+..  
+..      
+dp[1][7] = 2  
+로 기록한다.  
+
+여기서, 
+1번 물건은 첫번째 case 이기 때문에  
+(1번 물건을 무엇으로 할지도 중요하다. 그것은 뒤에...)    
+가방 무게가 동적으로 변하는 case를 고려하지 않아도 된다.  
+
+nxt   
+2번 무게5kg , val=5 라고 가정 하면    
+2번을 담을 수 있는 5kg 가방 부터 0이 아닌  
+해를 가질텐데  
+이때, 담을 것인지 skip 할 것인지  
+둘 중 하나를 DP의 메모를 조회해서 결정 해 준다.  
+
+2번을 5kg 가방에 담으면  
+첫번째 물건의 처리가 되었기 때문에  
+이 케이스를 참조 해야 한다. 
+DP!!!  
+
+만약 5kg 가방이 주어 지면,  
+2번 물건은 담을 수 있는데  
+2번을 담고 남는 가방용량은  
+0kg이 된다.  
+
+이때, 이 녀석을  담는 case 와  
+담지 않는 case 는 
+1번 물건의 가방무게가 0kg 일때와  
+5kg 일때의 최적해를 비교해 보면  
+답을 구 할 수 있다.   
+
+2번 물건을 담는 CASE   
+1번의 가방 무게는  
+동적으로 바뀐 0kg   
+이때 1번에서의 최적 값=0 이다    
+즉, 2번 5kg 배낭에서 2번을 담으면 5kg-5kg =0으로  
+남는 가방의 무게는 0 
+이 무게=0 이 바로  
+1번 가방을 조회할 무게이다.  
+즉, 이때 상황의 해는        
+1번 0kg 배낭의 최적 해 + 2번 물건 값 = 5   
+되며, 
+dp[1번 물건][5kg - 2번무게 5kg] + 2번 값 = 5 
+
+2번 물건이 안 담기는 CASE 
+이는 5kg 백에 1번만 있는 case 로   
+dp[1번 물건][5kg] = 2 
+가 된다.   
+
+위 2 case 를 비교하면 5 >2 크므로  
+가방이 5kg 무게 일때 최적의 해는 5가 된다.  
+
+이 를 물건갯수 * 가방 최대 용량 만큼 탐색해서  
+매 부분해를 그 전의 해와  또 동적으로 변한 인덱스를  
+참조한 값 과 비교해서 결정 해 주면 된다.  
+
+
+## ☝️ 풀이 코드 
+```py
+N, K = map(int, input().split())
+board = [  list(map(int, input().split()))  for _ in range(N) ]
+board.sort(reverse=True) # <- issue 1
+
+dp = [ [0]*(K+1) for _ in range(N+1) ]
+for i in range(1,N+1) :
+    curW = board[i-1][0]
+    curV = board[i-1][1]
+    for sackW in range(K+1) :
+        if curW > K : dp[i]=dp[i-1]
+        if curW > sackW : continue  
+        dp[i][sackW] = max(dp[i-1][sackW-curW]+curV, dp[i-1][sackW])
+print(dp[N][K])
+```
+     
