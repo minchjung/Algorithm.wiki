@@ -7,7 +7,6 @@
 
 ## 🤟 풀이 코드
 ```cpp
-# 줄세우기
 // 1200 위상정렬 G2 문제집 1766
 #include<bits/stdc++.h>
 using namespace std; 
