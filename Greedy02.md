@@ -19,12 +19,6 @@ typedef priority_queue<int> pqi;
 #define Y second 
 #define loop(i,a,b) for(int i=a; i<b; i++) 
 
-bool border(int r, int c, int N, int M){ return 0 > r || r >= N || 0 > c || c >= M ; }
-bool desc(int a, int b) { return a > b ;}
-
-int dx[4] = {0,0,-1,1};
-int dy[4] = {-1,1,0,0};
-
 int N, K;
 pii dia[300001]; 
 int bag[300001]; 
