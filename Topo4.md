@@ -4,12 +4,11 @@
 ## ☝️ Issue
 > Issue to Check   
 > When you needs the results everytime after BFS   
-> and pick the answer from those again,      
+> and you'd like to get the answer from those again,      
 > Figure out the max value on a single BFS case       
-> and Memo that result.   
+> and Save that result.   
 > Repeat that process on every BFS     
-> Pick the max one again from the results,   
-> that you memo after done all BFS        
+> Pick the max one again from the results,that you've saved after done all BFS        
 
 ## ✌️ Code  
 ```cpp
