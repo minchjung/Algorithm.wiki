@@ -13,7 +13,7 @@
 > Repeat it !!   
  >Code this with BFS (Q, or PQ, and DP=> you must have indgree array to save the count value)    
    
-## ✌️  Code by py
+## ✌️  Code
 ```py
 # 줄세우기
 from collections import deque 
