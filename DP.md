@@ -102,7 +102,7 @@ int main(){
 ## Kanpsack !! 
 이 문제는 2차원 동적 계획법을 활용하는  
 전형적인 알고리즘 예제라고 한다.   
-이름도 KnapSack[0/1] algorithm   
+이름도 [0/1]KnapSack algorithm   
 
 
 블로그, 유투브등을 계속 봤는데 이해가 잘 안됬었는데  ㅠㅠ  
@@ -118,7 +118,7 @@ int main(){
 Fraction 의미 그대로   
 ===> Sack에 담을 물건이나 노드 값을 쪼갤 수 있을 때 가능하다.  
 
-둘째로, 1/0 <- True/False  
+둘째로, 0/1 <- True/False  
 Sack에 담을 물건이 쪼개 질 수 없는 상태  
 즉 담거나 아니면 담지 않거나  
 두 가지 case로 나눠야 할 때이다.  
