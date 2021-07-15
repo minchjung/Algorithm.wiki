@@ -8,8 +8,7 @@
 > Figure out the max value on a single BFS case       
 > and Save that result.   
 > Repeat that process on every BFS     
-> Pick the max one again from the results,that you've saved after done all BFS        
-
+> Pick the max one again from the results,that you've saved  
 ## ✌️ Code  
 ```cpp
 #include<bits/stdc++.h>
