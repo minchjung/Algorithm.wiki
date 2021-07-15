@@ -3,9 +3,9 @@
 > [**BOJ ACM Craft**](https://www.acmicpc.net/problem/1005)
 ## ☝️ Issue
 > Issue to Check   
-> Initalize array and vector not on global  
-> Q has to be clear if it exit befor pop everything out   
-> => simply declare Q when it needs    
+> Initialize array and vector not on global (C++)    
+> Q has to be cleared if it exits before pops everything out   
+> by simply declare Q when it needs    
 > => queue<> Q;  
 
 ## ✌️ Code  
