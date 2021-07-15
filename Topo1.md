@@ -1,7 +1,7 @@
 # 📁 1200 위상정렬 G2_ [BOJ] : 2252 줄 세우기 
 ## 🧾 문제
 > [**BOJ 2252 줄 세우기**](https://www.acmicpc.net/problem/2252)
-## ☝️ Theory
+## ☝️ Steps of the Topological Sort
 > Very Good example to learn Topological Sort   
 > First and typical step is to find out the graph structure like parent -> child      
 > Next, count the numbers of the ancestor nodes       
