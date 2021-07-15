@@ -61,9 +61,4 @@ int main(void){
     
     return 0;
 }
-// Issue to Check 
-// Initalize array and vector not on global
-// Q has to be clear if it exit befor pop everything out 
-// => simply declare Q when it nees  
-// => queue<> Q;
 ```
