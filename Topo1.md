@@ -5,7 +5,7 @@
 ## ☝️ Steps of the Topological Sort
   
 > First and typical step is to find out the graph structure like parent -> child      
-> Next, count a number of the ancestor on each node       
+> Next, count a total number of the ancestor on each node       
 > Start from the one that has no parents  
 > Let all of its child nodes free  -> count -1   
 > From doing so, find any of its child nodes that has no parents again.      
