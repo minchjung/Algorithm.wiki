@@ -3,7 +3,7 @@
 > [**BOJ 음악프로그램**](https://www.acmicpc.net/problem/2623)
 ## ☝️ Issue
 > Issue to ..   
-> Set the directed graph by listed inputs, that are partial of whole map
+> Set the directed graph by listed inputs, that are partial of whole map  
 > Go to check the code   
 ## ✌️ Code  
 ```cpp
