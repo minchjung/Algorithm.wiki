@@ -2,13 +2,9 @@
 ## 🧾 문제
 > [**BOJ 음악프로그램**](https://www.acmicpc.net/problem/2623)
 ## ☝️ Issue
-> Issue to Check   
-> When you needs the results everytime after BFS   
-> and you'd like to get the answer from those again,      
-> Figure out the max value on a single BFS case       
-> and Save that result.   
-> Repeat that process on every BFS     
-> Pick the max one again from the results,that you've saved  
+> Issue when you get a input  
+> Set the one direction graph by listed input values  
+> Go to check the code   
 ## ✌️ Code  
 ```cpp
 // 1200 위상정렬 G2 2623_음악프로그램
