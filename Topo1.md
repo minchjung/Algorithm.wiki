@@ -6,9 +6,9 @@
   
 > First and typical step is to find out the graph structure like parent -> child      
 > Next, count a total number of the ancestor on each node       
-> Start from the one that has no parents  
+> Start from the one that has no parent  
 > Let all of its child nodes free  -> count -1   
-> From doing so, find any of its child nodes that has no parents again.      
+> From doing so, find any of its child nodes that has no parent again.      
 > Now that it becomes a new top node from newer map,         
 > Put that new one after its parent<- order(the answer)      
 > Repeat it !!   
