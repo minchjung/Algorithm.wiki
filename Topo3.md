@@ -1,14 +1,12 @@
-# 📁 1210 트리 Graph G3 LCA(11437) 
+# 📁 1200 위상정렬 Graph G3 ACM Craft(1005) 
 ## 🧾 문제
-> [**BOJ LCA**](https://www.acmicpc.net/problem/11437)
+> [**BOJ ACM Craft**](https://www.acmicpc.net/problem/1005)
 ## ☝️ Issue
-> Try to use vector other than Stack   
-> More usuable to clear and initialize   
-> You had the Runtime error(Double Free)   
-> which is about the Stack overflow (I assume)   
-> => clear stack after DFS  
-> by vector.clear(), declare stack with vector ahead     
-
+> Issue to Check   
+> Initalize array and vector not on global  
+> Q has to be cleared if it exits befor pops everything out   
+> => simply declaring Q when it needs    
+> => queue<> Q;  
 
 ## ✌️ Code  
 ```cpp
@@ -22,6 +20,7 @@ typedef vector<long long> vl;
 #define in1(a) cin >> a 
 #define in2(a,b) cin >> a >> b 
 #define out1(a) cout << a <<"\n"; 
+
 
 int T, N, K, W, a, b;
 void goTopo(void){
@@ -54,7 +53,7 @@ void goTopo(void){
             if(--ind[nxt]==0) Q.push(nxt);// and if nxt is now the topest => Q push
         }
     }
-    out1(ans[W]); //get print out answer
+    out1(ans[W]); //get print answer
 }
 int main(void){
     ios::sync_with_stdio(0); cin.tie(0);
