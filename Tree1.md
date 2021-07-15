@@ -7,7 +7,7 @@
 > You had the Runtime error(Double Free)   
 > which is about the Stack overflow (I assume)   
 > => clear stack after DFS  
-> by vector.clear(), declare stack with vector ahead     
+> by vector.clear(), declare stack with vector ahead of each try 
 
 
 ## ✌️ Code  
