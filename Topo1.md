@@ -4,13 +4,12 @@
 ## ☝️ 
 > Very Good example to learn Topological Sort   
 > First and typical step is to find out the graph structure like parent -> child      
-> Next, must count the numbers of the ancestor nodes     
-> If it has no parents , that's the one you'd like to start from
- >Start from vtp one (no parent) to put an order as the answer    
-> Let all of its child nodes free from that parent -> count -1   
-> Doing so find any of its child nodes that has no parents at all    
-> That becomes a new top node from newer map    
-> Finally you put that new node after the first one <- order(the answer)      
+> Next, count the numbers of the ancestor nodes       
+> Start from the one that has no parents  
+> Let all of its child nodes free  -> count -1   
+> From doing so, find any of its child nodes that has no parents again.      
+> Now that it becomes a new top node from newer map,         
+> Put that new top one after its parent<- order(the answer)      
 > Repeat it !!   
  >Code this with BFS (Q, or PQ, and DP=> you must have indgree array to save the count value)    
    
