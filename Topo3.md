@@ -5,7 +5,7 @@
 > Issue to Check   
 > Initialize array and vector not on global (C++)    
 > Q has to be cleared if it exits before pops everything out   
-> by simply declare Q when it needs    
+> by simply declaring Q when it needs    
 > => queue<> Q;  
 
 ## ✌️ Code  
