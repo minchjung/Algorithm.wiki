@@ -4,7 +4,7 @@
 ## ☝️ Issue
 > Issue to Check   
 > When you needs the results everytime after BFS   
-> and pick the answer from the results,    
+> and pick the answer from those again,    
 > max to figure that out on BFS      
 > and Memo that max result from every BFS    
 > and Pick the max one from that result     
