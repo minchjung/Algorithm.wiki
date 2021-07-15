@@ -118,11 +118,11 @@ int main(){
 Fraction 의미 그대로   
 ===> Sack에 담을 물건이나 노드 값을 쪼갤 수 있을 때 가능하다.  
 
-둘째로, 0/1 <- False / True 
+둘째로, 0/1 <- False / True   
 Sack에 담을 물건이 쪼개 질 수 없는 상태  
-즉 담거나 아니면 담지 않거나  
+담거나 아니면 담지 않거나  
 두 가지 case로 나눠야 할 때이다.  
-1/0 Knapsack은 항상 Fraction의 해에 포함된다.  
+0/1 Knapsack은 항상 Fraction의 해에 포함된다.  
 fraction 그리디의 해 보다 절대 클 수 없다고 한다.  
 당연하다. Fraction으로 쪼개서 맥시멈으로 꽈아악 채운 경우가 그렇지 못한 경우가 보다 클 수 밖에없다(or 같거나)  
 
