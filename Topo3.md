@@ -52,7 +52,7 @@ void goTopo(void){
             if(--ind[nxt]==0) Q.push(nxt);// and if nxt is now the topest => Q push
         }
     }
-    out1(ans[W]); //get print answer
+    out1(ans[W]); //get print out answer
 }
 int main(void){
     ios::sync_with_stdio(0); cin.tie(0);
