@@ -3,9 +3,9 @@
 > [**BOJ 작업**](https://www.acmicpc.net/problem/2056)
 ## ☝️ Issue
 > Issue to Check   
-> When you needs the results everytime after BFS 
-> and pick the answer from the results,   
-> max to figure that out on BFS    
+> When you needs the results everytime after BFS   
+> and pick the answer from the results,    
+> max to figure that out on BFS      
 > and Memo that max result from every BFS    
 > and Pick the max one from that result     
 
