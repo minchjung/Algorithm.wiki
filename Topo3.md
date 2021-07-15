@@ -1,6 +1,14 @@
-# 
-## 
-##
+# 📁 1200 위상정렬 G3 ACM Craft(1005) 
+## 🧾 문제
+> [**BOJ ACM Craft**](https://www.acmicpc.net/problem/1005)
+## ☝️ Issue
+> Issue to Check   
+> Initalize array and vector not on global  
+> Q has to be clear if it exit befor pop everything out   
+> => simply declare Q when it needs    
+> => queue<> Q;  
+
+## ✌️ Code  
 ```cpp
 #include<bits/stdc++.h>
 using namespace std; 
