@@ -8,7 +8,8 @@
 > Figure out the max value on a single BFS case       
 > and Memo that result.   
 > Repeat that process on every BFS     
-> Pick the max one from the results that you memo after done all BFS        
+> Pick the max one again from the results,   
+> that you memo after done all BFS        
 
 ## ✌️ Code  
 ```cpp
