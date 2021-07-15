@@ -1,12 +1,14 @@
-# 📁 1200 위상정렬 G3 ACM Craft(1005) 
+# 📁 1210 트리 Graph G3 LCA(11437) 
 ## 🧾 문제
-> [**BOJ ACM Craft**](https://www.acmicpc.net/problem/1005)
+> [**BOJ LCA**](https://www.acmicpc.net/problem/11437)
 ## ☝️ Issue
-> Issue to Check   
-> Initialize array and vector not on global (C++)    
-> Q has to be cleared if it exits before pops everything out   
-> by simply declaring Q when it needs    
-> => queue<> Q;  
+> Try to use vector other than Stack   
+> More usuable to clear and initialize   
+> You had the Runtime error(Double Free)   
+> which is about the Stack overflow (I assume)   
+> => clear stack after DFS  
+> by vector.clear(), declare stack with vector ahead     
+
 
 ## ✌️ Code  
 ```cpp
