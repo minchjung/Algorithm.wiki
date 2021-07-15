@@ -9,7 +9,7 @@
 > Let all of its child nodes free  -> count -1   
 > From doing so, find any of its child nodes that has no parents again.      
 > Now that it becomes a new top node from newer map,         
-> Put that new top one after its parent<- order(the answer)      
+> Put that new top after its parent<- order(the answer)      
 > Repeat it !!   
  >Code this with BFS (Q, or PQ, and DP=> you must have indgree array to save the count value)    
    
