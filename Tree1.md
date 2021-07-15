@@ -45,7 +45,7 @@
         ios::sync_with_stdio(0); cin.tie(0);
         in1(N); // num of node
         loop(i,0,N-1){ // problem says N-1 edge info btw two (Be careful!!) 
-            in2(a,b); // edges goes to both direction since its Tree 
+            in2(a,b); // edge goes to both direction since its Tree 
             board[a].push_back(b);
             board[b].push_back(a);
         }
