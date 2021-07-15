@@ -4,7 +4,7 @@
 ## ☝️ Issue
 > Issue to Check   
 > Initalize array and vector not on global  
-> Q has to be cleared if it exits befor pops everything out   
+> Q has to be cleared if it exits before pops everything out   
 > => simply declaring Q when it needs    
 > => queue<> Q;  
 
