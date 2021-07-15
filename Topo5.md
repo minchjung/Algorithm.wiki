@@ -2,8 +2,8 @@
 ## 🧾 문제
 > [**BOJ 음악프로그램**](https://www.acmicpc.net/problem/2623)
 ## ☝️ Issue
-> Issue when you get a input  
-> Set the one direction graph by listed input values  
+> Issue to ..   
+> Set the directed graph by listed inputs, that are partial of whole map
 > Go to check the code   
 ## ✌️ Code  
 ```cpp
