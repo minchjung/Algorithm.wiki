@@ -39,7 +39,7 @@ void goTopo(void){
         ind[b]++; // b +1 since it has prereq, a
     }
     in1(W);// last building to exit 
-    loop(i,1,N+1){ // To find the topest 
+    loop(i,1,N+1){ // To find the top
         if(ind[i] ==0){ //since it has no prereq, means that the one is the top
             Q.push(i); //push it into Q
             ans[i] =dur[i]; // Memo the time to build of it
