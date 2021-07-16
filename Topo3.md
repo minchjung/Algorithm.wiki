@@ -47,10 +47,10 @@ void goTopo(void){
     }
     while(!Q.empty()){ //BFS
         int cur = Q.front(); Q.pop(); 
-        if(cur == W) break; // if its last one =>  break
+        if(cur == W) break; // if its the last =>  break
         for(auto nxt : arr[cur]){ // or get rid of a number of edges
             ans[nxt] = max(ans[nxt], ans[cur] + dur[nxt]); //Choose acculmulated building time 
-            if(--ind[nxt]==0) Q.push(nxt);// and if nxt is now the topest => Q push
+            if(--ind[nxt]==0) Q.push(nxt);// and if nxt has no parent => Q push
         }
     }
     out1(ans[W]); //get print answer
