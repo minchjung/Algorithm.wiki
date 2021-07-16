@@ -36,7 +36,7 @@ void goTopo(void){
     loop(i,1,K+1){ // get all info of every edge 
         in2(a,b); // a is prerequisite of b 
         arr[a].push_back(b);
-        ind[b]++; // b +1 since it has prereq, a
+        ind[b]++; // count+1 on indegree array sine b has prereq of a 
     }
     in1(W);// last building to exit 
     loop(i,1,N+1){ // To find the top
