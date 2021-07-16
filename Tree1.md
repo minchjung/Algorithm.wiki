@@ -3,7 +3,7 @@
 > [**BOJ LCA**](https://www.acmicpc.net/problem/11437)
 ## ☝️ Issue
 > Try to use vector other than Stack   
-> More usuable to clear and initialize   
+> More usuable to clear and initialize it  
 > You had the Runtime error(Double Free)   
 > which is about the Stack overflow (I assume)   
 > => clear stack after DFS  
