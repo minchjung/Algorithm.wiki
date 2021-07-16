@@ -46,11 +46,11 @@ print(ans)
  하나씩 `goCheck`으로 넘겨 준다.  
  
 ```py
-def goCheck(culTo_change):
+def goCheck(colTo_change):
     global N 
     status=[False]*(N+1)
     tot = 0 
-    for row in culTo_change : 
+    for row in colTo_change : 
         status[row] =True
 ```
  `status` 리스트를 둬서 조합으로 넘어온 열 인덱스를  
