@@ -1,17 +1,18 @@
 # 📁 1865 Bellman Fords[Graph] G4 웜홀(1865) 
 ## 🧾 문제
 > [**BOJ 웜홀**](https://www.acmicpc.net/problem/1865)
-## ☝️ 
-Bellman Fords       
-To find optimize of the **min distance** from start node to every nodes         
+## ☝️ Bell,am Fords Algorithm
+Bellman Fords is to find optimize of the **min distance**  
+from start position to every vertex in a weighted graph          
 Unlike Dijkstra algorithm, you can have an answer for the **cyclic graph**        
 Thing is to init **distance[every node] = INF**, so that you can set your **start node = 0**     
-and update minimum distance every time visit through the edges     
-Plus, you dont get it if its **negative cycle**  
-For this problem, you just find out whether its negative cycle or not    
+and update minimum distance every time you go visit by   
+comparing distance that already exists and computing one via current node       
+Plus, you dont get an answer if its **negative cycle**  
+For this problem, you just need to find out whether this graph has negative cycle or not    
 ,which also means that Bellman Fords works or not      
 
-[Reference Link] 
+[Bellman Fords Reference ] 
 
 
 ## ✌️ Code 
