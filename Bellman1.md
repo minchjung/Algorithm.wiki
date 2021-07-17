@@ -9,6 +9,7 @@ Thing is to init **distance[every node] = INF**, so that you can set your **star
 and update minimum distance every time you go visit by   
 comparing distance that already exists and computing one via current node       
 Plus, you dont get an answer if its **negative cycle**  
+
 For this problem, you just need to find out whether this graph has negative cycle or not    
 ,which also means that Bellman Fords works or not      
 
