@@ -3,13 +3,13 @@
 > [**BOJ 타임머신**](https://www.acmicpc.net/problem/11657)
 ## ☝️ Bellman   
 ### [Graph **disconnected**] &&  [**negative cycle**]   
-⚠️`dis` distance arr type should be `long long`     
-⚠️`INF` or `MAX` for `dis[]` initial values = long long MAX (`LLONG_MAX`)       
-if you add anything to `INF` than you get wrong answer        
-⚠️ Graph could be disconnected from starting point <-- no way to go certain node   
-you have to check this by `dis[cur] =INF` with min of `dis[nxt]`     
-[Bellman Fords Steps](https://github.com/minchjung/Algorithm/wiki/Bellman1)      
-[Bellman Fords Reference ](https://ratsgo.github.io/data%20structure&algorithm/2017/11/27/bellmanford/)      
+> ⚠️`dis` distance arr type should be `long long`     
+> ⚠️`INF` or `MAX` for `dis[]` initial values = long long MAX (`LLONG_MAX`)       
+> if you add anything to `INF` than you get wrong answer        
+> ⚠️ Graph could be disconnected from starting point <-- no way to go certain node   
+> you have to check this by `dis[cur] =INF` with min of `dis[nxt]`     
+> [**Bellman Fords Steps**](https://github.com/minchjung/Algorithm/wiki/Bellman1)      
+> [**Bellman Fords Reference** ](https://ratsgo.github.io/data%20structure&algorithm/2017/11/27/bellmanford/)      
 
 
 ## ✌️ Code 
