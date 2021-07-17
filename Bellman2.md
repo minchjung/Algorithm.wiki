@@ -2,7 +2,7 @@
 ## 🧾 문제
 > [**BOJ 타임머신**](https://www.acmicpc.net/problem/11657)
 ## ☝️ Bellman   
-### [Graph disconnected in somewhere from start][negative cycle]   
+### [Graph **disconnected**] &&  [**negative cycle**]   
 ⚠️`dis` distance arr type should be `long long`     
 ⚠️`INF` or `MAX` for `dis[]` initial values = long long MAX (`LLONG_MAX`)       
 if you add anything to `INF` than you get wrong answer        
