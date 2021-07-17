@@ -2,16 +2,16 @@
 ## 🧾 문제
 > [**BOJ 웜홀**](https://www.acmicpc.net/problem/1865)
 ## ☝️ 
-Bellman Fords     
-To find optimize of the **min distance** from start node to every nodes       
-Unlike Dijkstra algorithm, you can have an answer for the **cyclic graph**      
-Thing is to init **distance[every node] = INF**, so that you can set your **start node = 0**   
-and update minimum distance every time visit through the edges 
-Plus, you dont get it if its **negative cycle**
-For this problem, you just find out whether its negative cycle or not  
-,which also means that Bellman Fords works or not    
-No need the 
-[설명 참조] 
+Bellman Fords       
+To find optimize of the **min distance** from start node to every nodes         
+Unlike Dijkstra algorithm, you can have an answer for the **cyclic graph**        
+Thing is to init **distance[every node] = INF**, so that you can set your **start node = 0**     
+and update minimum distance every time visit through the edges     
+Plus, you dont get it if its **negative cycle**  
+For this problem, you just find out whether its negative cycle or not    
+,which also means that Bellman Fords works or not      
+
+[Reference Link] 
 
 
 ## ✌️ Code 
