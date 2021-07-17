@@ -9,8 +9,8 @@
 > ⚠️ Graph could be disconnected from starting point <-- no way to go certain node   
 > you have to check this by `dis[cur] =INF` with min of `dis[nxt]`     
 
-> [**Bellman Fords Steps**](https://github.com/minchjung/Algorithm/wiki/Bellman1)      
-> [**Bellman Fords Reference** ](https://ratsgo.github.io/data%20structure&algorithm/2017/11/27/bellmanford/)      
+> [**Bellman Steps**](https://github.com/minchjung/Algorithm/wiki/Bellman1)      
+> [**Bellman Reference** ](https://ratsgo.github.io/data%20structure&algorithm/2017/11/27/bellmanford/)      
 
 
 ## ✌️ Code 
