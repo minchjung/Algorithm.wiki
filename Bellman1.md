@@ -1,7 +1,7 @@
 # 📁 1865 Bellman Fords[Graph] G4 웜홀(1865) 
 ## 🧾 문제
 > [**BOJ 웜홀**](https://www.acmicpc.net/problem/1865)
-## ☝️ Bell,am Fords Algorithm
+## ☝️ Bellman Fords Algorithm
 Bellman Fords is to find optimize of the **min distance**  
 from start position to every vertex in a weighted graph          
 Unlike Dijkstra algorithm, you can have an answer for the **cyclic graph**        
@@ -12,8 +12,7 @@ Plus, you dont get an answer if its **negative cycle**
 
 For this problem, you just need to find out whether this graph has negative cycle or not    
 ,which also means that Bellman Fords works or not      
-
-[Bellman Fords Reference ] 
+[Bellman Fords Reference ](https://ratsgo.github.io/data%20structure&algorithm/2017/11/27/bellmanford/)  
 
 
 ## ✌️ Code 
