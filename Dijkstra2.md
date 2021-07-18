@@ -1,4 +1,4 @@
-# 📁 1200 Dijkstra Graph G5 최소비용 구하기2(11779) 
+# 📁 1200 Dijkstra Graph G3 최소비용 구하기2(11779) 
 ## 🧾 문제
 > [**BOJ 최소비용 구하기2**](https://www.acmicpc.net/problem/11779)
 ## ☝️ 
