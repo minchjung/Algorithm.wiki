@@ -1,7 +1,7 @@
 # 📁 612 BFS G5 17141 -백준(BOJ) 연구소 2 
 ### 🧾 문제    
 >[__전체링크__](https://www.acmicpc.net/problem/17141)
-### Soln☝️  BFS 필요 값 set    
+### ☝️  Setting     
 1. `board[][]` 받을 때, 숫자로 주어지면 시간 기록이 헷갈리까 싶어 문자로 교체    
    (결론적으로 교체 하지 않아도 된다. vis 에서 처리하면 되기 때문 )  
 2. `vis[][]` 를 board와 같은 행렬로 set 하는데  조합 케이스 마다   
@@ -10,7 +10,7 @@
 4. `dirX, dirY` BFS 필수품 상 하 좌 우 용 direction 배열을 row, col 로 set  
 5. input 받을때, 바이러스를 놓을 수 있는 자리를 empty spot로 바꿔서 board에 담아 준다. 
     
-### Soln✌️ 조합 과 Queue준비 !! 
+### ✌️ 조합 과 Queue  
  1. `virSpot` 에 바이러스를 놓을 수 있는 모든 자리의 정보가 담겨 있다.  
  위 리스트로 실제 놓을 수 있는 바이러스 개수 만큼 조합을 짜준다.  
  2. 조합의 케이스마다 BFS 수행 
@@ -25,7 +25,7 @@
  7. Mind that you init Queue and Vist-List if it starts from new combination   
    
 
-### Soln🤟 BFS 수행   
+### 🤟 BFS   
 1. 현재 바이러스 위치에서 <-visit 처리 됨     
 2. 상하좌우로 갈 수 있는지 check 한다      
 3. 경계를 넘지 않고    
