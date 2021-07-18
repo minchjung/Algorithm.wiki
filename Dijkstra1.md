@@ -14,8 +14,8 @@ Q에 항상 최소 cost로 갈 수 있을때만 next node 와 그때의 cost를 
 2. 1번이 아니면    
 > *    연결된 next node를 모두 탐색해서 다시 next로 갈때도 최소 경로인지 check    
 > *    위가 true -> Q push(next node 와 지금까지 path 의 총 cost)    
-3. dist[nxt node] 값 을 update 해주고 모두 탐색  
-4. dist[] <ㅡ root로 부터 모든 정점 까지의 최소 비용이 기록되 있게됨.   
+3. dist[nxt node] 값을 Q push 할때 update  
+4. BFS로 모두 탐색후, dist[] <ㅡ root로 부터 모든 정점 까지의 최소 비용이 기록됨.   
         
 
 ## ✌️ Code  
