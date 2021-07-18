@@ -4,15 +4,16 @@
 ## ☝️ Basic Step  
 BFS with Priority Queue    
 우선순위 = cost    
-visp[] 대신 dist[], or cost[]    
+visp[] 대신 dist[], or cost[]      
+Q에 항상 최소 cost로 갈 수 있을때만 next node 와 그때의 cost를 push 해주는 방식   
  
 1. 현재 정점에 기록된 cost 보다   
    BFS 어떤 경로를 통해 도달한 cost가 크면       
 >  * 그 경로 삭제 Q.pop (continue) 
 >  * 이 경로를 통해서 방문할 next 경우를 탐색하지 않고 미리 cut      
 2. 1번이 아니면    
-> *    연결된 next node를 모두 탐색해서 다시 next로 갈때도 최소 경로인지 확인하고      
-> *    Q push(next node 와 지금까지 path 의 총 cost)    
+> *    연결된 next node를 모두 탐색해서 다시 next로 갈때도 최소 경로인지 check    
+> *    위가 true -> Q push(next node 와 지금까지 path 의 총 cost)    
 3. dist[nxt node] 값 을 update 해주고 모두 탐색  
 4. dist[] <ㅡ root로 부터 모든 정점 까지의 최소 비용이 기록되 있게됨.   
         
