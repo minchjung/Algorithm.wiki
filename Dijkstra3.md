@@ -52,6 +52,7 @@ int main(void){
 }
 ```
 ## 🤟 Code py
+```py
 import heapq 
 V,E =map(int, input().split())
 start =int(input())
@@ -79,5 +80,4 @@ for i in range(1,V+1):
     if isUsed[i]==11*E: print("INF")
     else: print(isUsed[i])
 # 912ms 겨우 통과..;
-```py
 ```
