@@ -2,7 +2,7 @@
 ## 🧾 문제
 > [**BOJ 최단경로**](https://www.acmicpc.net/problem/1753)
 ## ☝️ 
-[**기본 구현 참조 👉 **](https://github.com/minchjung/Algorithm/wiki/Dijkstra1)   
+[**기본 구현 참조 👉**](https://github.com/minchjung/Algorithm/wiki/Dijkstra1)   
  
 ## ✌️ Code cpp  
 ```cpp
