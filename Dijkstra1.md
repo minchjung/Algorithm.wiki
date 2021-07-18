@@ -1,8 +1,18 @@
 # 📁 1200 Dijkstra Graph G5 최소비용 구하기(1916) 
 ## 🧾 문제
 > [**BOJ 최소비용 구하기**](https://www.acmicpc.net/problem/1916)
-## ☝️ Issue
-
+## ☝️ Basic Step  
+BFS with Priority Queue    
+우선순위 = cost    
+visp[] 대신 dist[], or cost[]    
+* Q push check   
+* 1. 현재 정점에 기록된 cost < BFS를 통해 짜여진 어떤 경로를 통해 도달한 현재 정점 까지의 cost       
+* * 그 경로 삭제 Q.pop (continue) 
+* * 이 경로를 통해서 방문한 경우를 미리 cut      
+* 2. 지금 경로로 도달한 현재 정점 까지의 cost가 최소로 update 가능성이 있다면    
+* *    연결된 next node를 모두 탐색해서 다시 최소 경로인지 확인하고    
+* *    Q push    
+        
 
 ## ✌️ Code  
 ```cpp
