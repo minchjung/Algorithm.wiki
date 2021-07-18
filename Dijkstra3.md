@@ -2,8 +2,11 @@
 ## 🧾 문제
 > [**BOJ 최단경로**](https://www.acmicpc.net/problem/1753)
 ## ☝️ 
-[** Dijkstra 기본 구현 참조**](https://github.com/minchjung/Algorithm/wiki/Dijkstra1)   
- 
+  
+> 2달전 python으로 짠 코드와 거의 동일 하지만      
+> python으로 시간 초과로 고생을 좀했는데..    
+> C++은 넉넉하다.       
+> [**Dijkstra 기본 구현 참조**](https://github.com/minchjung/Algorithm/wiki/Dijkstra1) 
 ## ✌️ Code cpp  
 ```cpp
 #include<bits/stdc++.h> 
