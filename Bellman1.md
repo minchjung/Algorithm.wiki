@@ -7,9 +7,9 @@ from start position of the weighted graph to every vertex
 Unlike Dijkstra algorithm, its perfectly works to get min distance on **cyclic graph**
 but not on negative cycle        
 
-Compare the distance calculated through the current node   
-with the distance that already exists.
-Minimum distance get updated on every visit
+Comparing the distance calculated through the current node   
+with the distance that already exists,  
+the minimum distance get updated on every visit
 
 Not work on **negative cycle**  
 For this problem, you just need to find out whether this graph has negative cycle or not    
