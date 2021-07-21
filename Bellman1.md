@@ -4,7 +4,8 @@
 ## ☝️ Bellman Fords Algorithm
 Bellman Fords is to find optimize of the **min distance**  
 from start position of the weighted graph to every vertex             
-Unlike Dijkstra algorithm, work on **cyclic graph**        
+Unlike Dijkstra algorithm, its perfectly works to get min distance on **cyclic graph**
+but not on negative cycle        
 
 Compare the distance calculated through the current node   
 with the distance that already exists.
