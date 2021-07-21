@@ -3,13 +3,14 @@
 > [**BOJ 웜홀**](https://www.acmicpc.net/problem/1865)
 ## ☝️ Bellman Fords Algorithm
 Bellman Fords is to find optimize of the **min distance**  
-from start position to every vertex in a weighted graph          
-Unlike Dijkstra algorithm, you can have an answer for the **cyclic graph**        
-Thing is to init **distance[every node] = INF**, so that you can set your **start node = 0**     
-and update minimum distance every time you go visit by   
-comparing distance that already exists and computing one via current node       
-Plus, you dont get an answer if its **negative cycle**  
+from start position of the weighted graph to every vertex             
+Unlike Dijkstra algorithm, work on **cyclic graph**        
 
+Compare the distance calculated through the current node   
+with the distance that already exists.
+Minimum distance get updated on every visit
+
+Not work on **negative cycle**  
 For this problem, you just need to find out whether this graph has negative cycle or not    
 ,which also means that Bellman Fords works or not      
 [Bellman Fords Reference ](https://ratsgo.github.io/data%20structure&algorithm/2017/11/27/bellmanford/)  
