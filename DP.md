@@ -236,7 +236,7 @@ for i in range(1,N+1) :
         dp[i][sackW] = max(dp[i-1][sackW-curW]+curV, dp[i-1][sackW])
 print(dp[N][K])
 ```
-## 🔏 트리 DP 와 knapsack 
+## 🔏 트리 DP 와 knapsack 7/29
 knapSack이 트리DP 이냐? 라는 부분에 대해 다시 한번 생각해볼 문제다..  (form  규현, thanks bro)  
 물건을 노드라고 보고  물건을 따라 탐색 하는 과정은 (내 생각엔 완변학 ) 트리 구조다.    
 그런데 나는 가방 탐색 과정을 트리 라고 언급 했으니 문제의 소지가 있을듯 하다..   
