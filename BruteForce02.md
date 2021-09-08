@@ -79,7 +79,8 @@ deep copy 또는 다른 주소 값을 가지는 list를 만들어야 함.
 ` ref = [ t[:] for t in temAns ]` 
 리스트 전체를 슬라이싱으로 받아서 새로운 리스트를 넘겨주면  
 다른 주소 값으로 할당 된다.  
-      
 
+### 유사한 문제
+[Programmers 행렬 테두리 회전](https://github.com/minchjung/Algorithm/blob/main/Programmers_Bruteforce.py)   
  
      
