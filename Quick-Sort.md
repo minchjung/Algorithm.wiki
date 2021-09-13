@@ -18,7 +18,5 @@ const quickSort =(arr) {
   }
   return [...quickSort(left, callback),key, ...quickSort(right, callback) ];
 };
-// That is !! very COOOOOOOOL !! 
-// Has to remember the way of merging two arrays 
-// after sorting array from left to right (comes back to from recursion)
+
 ```
