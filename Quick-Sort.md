@@ -1,6 +1,6 @@
 ### :point_up: Quick Sort by Recursion 
 1. Pick the pivot value (Here we set the first element in array)  
-2. Compare the all element with the pivot value    
+2. Compare the all element with the pivot(key <- in Source code)    
 3. The smaller one in another array(`left`), The bigger one in the other one (`right`)     
 4. Recursively repeat whole process until it has a single element  
 5. Return Value is the sorted`left` and `right` array  
