@@ -25,5 +25,4 @@ for i, num in enumerate(numbers):
         print(0,end=" ")
 ```
 ## 🔑 Soln
-전형적인 퀵-솔트 
-
+Typical Binary Sorting 
