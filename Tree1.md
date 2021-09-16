@@ -39,7 +39,7 @@
                 depth[nxt] = depth[cur]+1; // Memo its depth by adding 1 from his parent
             }
         }// done to save parents and depth of every node  
-        st.clear(); // <--ISSUE, without this, you've got Runtime Error(double free) 
+        st.clear(); // <--ISSUE, without this, you get Runtime Error(double free) 
     }
     int main(void){
         ios::sync_with_stdio(0); cin.tie(0);
