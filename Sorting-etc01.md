@@ -8,7 +8,7 @@
 그래서, tot 이긴 횟수만 카운트 하게 되면 => 오류!  
 
 
-### :crossed_fingers: Soruce Code
+### :crossed_fingers: Source Code by JS
 ```js 
 const sortArr =(a, b) =>   
     b.totWin  - a.totWin  || b.weiWin - a.weiWin 
