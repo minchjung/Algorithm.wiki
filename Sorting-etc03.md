@@ -10,7 +10,7 @@ map의 해당 index의 요소는 language의 모든 요소를 reduce로 탐색�
 point 와 preference로 계산해 누적으로 더해준 값이 된다!!    
 위 계산된 배열 중 max값을 찾아서   
 해당 값을 최초로 반환하는 index 가 답!!        
-#### :crossed_fingers:  Source Code 
+#### :crossed_fingers:  Source Code by JS
 ```js
 function solution(table, languages, preference) {
   const score = 6;
