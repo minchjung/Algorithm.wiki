@@ -37,7 +37,7 @@ function solution(weights, head2head) {
   return arr.sort(sortArr).map(ele => ele.id + 1)
 }
 ```
-### :love_you_gesture: from the best one 
+### :love_you_gesture: Refactoring from the best one 
 위 이중 for문 과정을 map reduce를 활용해서 구현   
 reduce 의 첫번째 인자로 새로운 obj를 생성하고   
 각각의 케이스에 맞게 속성값을 할당   
