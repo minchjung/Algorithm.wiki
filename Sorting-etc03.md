@@ -6,9 +6,10 @@
 
 따라서, table.sort() 먼저!  
 table.map loop 돌면서 language.reduce!    
-map의 해당 index의 요소는 language의 모든 요소를 탐색하면서     
+map의 해당 index의 요소는 language의 모든 요소를 reduce로 탐색하면서     
 point 와 preference로 계산해 누적으로 더해준 값이 된다!!    
-max값을 찾아서 해당 값을 최초로 반환하는 index 가 답이 됨!!        
+위 계산된 배열 중 max값을 찾아서   
+해당 값을 최초로 반환하는 index 가 답!!        
 #### :crossed_fingers:  Source Code 
 ```js
 function solution(table, languages, preference) {
