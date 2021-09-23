@@ -1,5 +1,6 @@
 ## Programmers 직업군 추천하기 
 #### :point_up:  Solution 
+문제의 sorting priority  
 1. 점수가 가장 높은 직업군   
 2. 점수가 같을때 직업군 알파벳 순서 
 
