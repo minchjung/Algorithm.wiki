@@ -10,7 +10,7 @@ js는 해당 모듈이 없다 !!
 6번 중복 순열 결과를 배열로 이어서 붙여주고 마지막에 sort!!          
 `pythons` 은 배열 `concat`이 `+=` 연산으로 가능       
 
-#### :crossed_fingers: Source Code 
+#### :crossed_fingers: Source Code by py
 ```py 
 from itertools import product
 def solution(word) :
