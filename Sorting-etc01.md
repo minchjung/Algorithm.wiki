@@ -5,6 +5,8 @@
 했지만, `N`은 승률 계산에 포함되지 않는다.  
 즉, 이긴 경기나 진 경기만 승률에 포함되는데.. 이는 당연한 상식이라  
 문제에서는 따로 설명해 놓지 않았다   
+그래서, tot 이긴 횟수만 카운트 하게 되면 => 오류!  
+
 
 ### :crossed_fingers: Soruce Code
 ```js 
@@ -38,15 +40,16 @@ function solution(weights, head2head) {
 }
 ```
 ### :love_you_gesture: Refactoring from the best one 
-위 이중 for문 과정을 map reduce를 활용해서 구현   
-reduce 의 첫번째 인자로 새로운 obj를 생성하고   
-각각의 케이스에 맞게 속성값을 할당   
-최종 return 된 obj가 map을 돌고있는 해당 index의 요소가 됨  
+위 이중 for문 과정을 map reduce를 활용해서 구현     
+reduce 의 첫번째 인자로 obj를 할당       
+각각의 케이스에 맞게 속성값을 할당     
+최종 return 된 obj가 map을 돌고있는 해당 index의 요소가 됨    
 
-그리고, map, reduce가 완료되 obj가 요소의 값으로 잡혀있는 배열을  
-승률 계산을 위해 다시한번 map으로 루프를 돌리고   
-다시 새롭게 생성된 배열을 sortArr 로직되로 sort를 동일하게 해준다,     
-마지막으로, index +1 을  요소로 가지는 배열을 return 해준다.    
+위 과정 완료 후 obj가 요소의 값으로 잡혀있는 배열을      
+승률 계산을 위해 map으로 루프를 돌리고    
+다시 생성된 배열을 sortArr 로직으로 sort!!       
+마지막으로, index +1 을  요소로 가지는 배열을 return   
+끝     
 
   
 ```js 
