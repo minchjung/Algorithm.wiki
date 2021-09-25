@@ -8,15 +8,63 @@
 `ref` 맵을 그때마다 퍼지는 바이러스의 시간 +1로 기록해주고  
 원래 `board[i][j] = 0`, 빈칸일 때만 퍼진 시간을 체크해주고 maxTime 을 해주면 된다.    
 벽인 case도 모두 `vis=True` 처리  
-### :crossed_fingers: 시간 초과 
-비활성 바이러스 시간 계산을 따로 해두다가 시간초과 발생    
-한번에 처리 하려고 이중 for문에 활성 case를 조합이 아닌 순차적으로 담고    
-q 시작 좌표를 다시 vis2처리 해주는 방식도 시간초과 발생    
+ 
 
-결론, 연구소2와 같은 방식으로 처리해주고    
-빈칸 일때만 시간 체크를 해주면 된다.  
 
-### :love_you_gesture: : 시간초과 발생 코드 by cpp
+#### :+1: Source code by py
+```py
+from collections import deque
+from itertools import combinations
+
+N, M  = map(int, input().split())
+board = [ [0]*N  for _ in range(N)]
+dirX = [0,0,-1,1]
+dirY = [1,-1,0,0]
+virSpot = []
+for i in range(N):
+    for j, num in  enumerate( list( map(int, input().split()) ) ):
+        if num == 2 : 
+            virSpot.append([i,j, 0])
+        board[i][j] = num
+
+minAns = N*N*N 
+for comb in combinations( virSpot, M) : 
+    q = deque()
+    vis = [[False]*N for _ in range(N)]
+    ref = [[0]*N for _ in range(N)]
+    maxTime = 0 
+
+    for com in comb :q.append(com)
+    for i in range(N):
+        for j in range(N) :
+            if board[i][j] == 1 : vis[i][j] = True
+    while q : 
+        row, col, sec = map(int, q.popleft())
+        vis[row][col] = True
+        for d in range(4) :
+            nxtRow = dirX[d] + row; 
+            nxtCol = dirY[d] + col
+            if nxtRow < 0 or nxtCol < 0 or nxtRow >= N or nxtCol >= N : continue 
+            if vis[nxtRow][nxtCol] : continue  
+            ref[nxtRow][nxtCol] = sec +1
+            vis[nxtRow][nxtCol] = True 
+            q.append([nxtRow, nxtCol, sec+1])
+    
+    boolCheck = True 
+    for v in vis :
+        if False in v :
+            boolCheck = False 
+            break 
+    if boolCheck : 
+        for i in range(N) :
+            for j in range(N) :
+                if board[i][j] == 0 :
+                    maxTime = max(maxTime, ref[i][j])
+        minAns = min(minAns, maxTime)
+if minAns == N*N*N : print(-1)
+else : print(minAns)
+```
+### :lock:  시간초과 발생 코드 by cpp
 
 ```cpp
 #include <bits/stdc++.h>
@@ -72,56 +120,10 @@ int main(){
     cout << maxANS ; 
 }
 ```
-#### :+1: Source code by py
-```py
-from collections import deque
-from itertools import combinations
+### :key: 시간 초과 해결
+비활성 바이러스 시간 계산을 따로 해두다가 시간초과 발생    
+한번에 처리 하려고 이중 for문에 활성 case를 조합이 아닌 순차적으로 담고    
+q 시작 좌표를 다시 vis2처리 해주는 방식도 시간초과 발생    
 
-N, M  = map(int, input().split())
-board = [ [0]*N  for _ in range(N)]
-dirX = [0,0,-1,1]
-dirY = [1,-1,0,0]
-virSpot = []
-for i in range(N):
-    for j, num in  enumerate( list( map(int, input().split()) ) ):
-        if num == 2 : 
-            virSpot.append([i,j, 0])
-        board[i][j] = num
-
-minAns = N*N*N 
-for comb in combinations( virSpot, M) : 
-    q = deque()
-    vis = [[False]*N for _ in range(N)]
-    ref = [[0]*N for _ in range(N)]
-    maxTime = 0 
-
-    for com in comb :q.append(com)
-    for i in range(N):
-        for j in range(N) :
-            if board[i][j] == 1 : vis[i][j] = True
-    while q : 
-        row, col, sec = map(int, q.popleft())
-        vis[row][col] = True
-        for d in range(4) :
-            nxtRow = dirX[d] + row; 
-            nxtCol = dirY[d] + col
-            if nxtRow < 0 or nxtCol < 0 or nxtRow >= N or nxtCol >= N : continue 
-            if vis[nxtRow][nxtCol] : continue  
-            ref[nxtRow][nxtCol] = sec +1
-            vis[nxtRow][nxtCol] = True 
-            q.append([nxtRow, nxtCol, sec+1])
-    
-    boolCheck = True 
-    for v in vis :
-        if False in v :
-            boolCheck = False 
-            break 
-    if boolCheck : 
-        for i in range(N) :
-            for j in range(N) :
-                if board[i][j] == 0 :
-                    maxTime = max(maxTime, ref[i][j])
-        minAns = min(minAns, maxTime)
-if minAns == N*N*N : print(-1)
-else : print(minAns)
-```
+결론, 연구소2와 같은 방식으로 처리해주고    
+빈칸 일때만 시간 체크를 해주면 된다. 
