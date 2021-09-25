@@ -7,7 +7,7 @@
 바이러스가 퍼진 시간 계산을 할때 다른점이 존재!!  
 `ref` 맵을 그때마다 퍼지는 바이러스의 시간 +1로 기록해주고  
 원래 `board[i][j] = 0`, 빈칸일 때만 퍼진 시간을 체크해주고 maxTime 을 해주면 된다.    
-벽인 case도 모두 `vis=True` 처리  
+벽인 case도 모두 `vis=True` 처리해주면서 ref를 BFS memo외에 참조하지 않음  
 
 #### :+1: [Source Code](https://github.com/minchjung/Algorithm/blob/main/labotoray3%20_17142.py)  
 ### :lock: 시간 초과 issue
