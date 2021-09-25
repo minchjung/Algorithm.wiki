@@ -1,6 +1,6 @@
 # 📁 612 BFS G4 17142 -백준(BOJ) 연구소 3 
 ### 🧾 문제    
->[__전체링크__](https://www.acmicpc.net/problem/17142)  
+>[__문제링크__](https://www.acmicpc.net/problem/17142)  
 >[__연구소2__](https://github.com/minchjung/Algorithm/wiki/BFS02)
 ### ☝️  Setting     
 [연구소2](https://github.com/minchjung/Algorithm/wiki/BFS02) 와 동일한데..      
