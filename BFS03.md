@@ -1,9 +1,9 @@
 # 📁 612 BFS G4 17142 -백준(BOJ) 연구소 3 
 ### 🧾 문제    
->[__전체링크__](https://www.acmicpc.net/problem/17142)
+>[__전체링크__](https://www.acmicpc.net/problem/17142)  
 >[__연구소2__](https://github.com/minchjung/Algorithm/wiki/BFS02)
 ### ☝️  Setting     
-1. 연구소2 와 동일한데..      
+1. [연구소2](https://github.com/minchjung/Algorithm/wiki/BFS02) 와 동일한데..      
 2. 바이러스가 퍼진 시간 계산을 할때 주의 해야함!!  
 3. ref 맵을 그때마다 퍼지는 바이러스의 시간 +1로 기록해주고  
 4. 원래 board[i][j] = 0, 빈칸일 때만 퍼진 시간을 체크해주고 maxTime 을 해주면 된다.  
