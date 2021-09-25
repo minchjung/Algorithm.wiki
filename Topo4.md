@@ -3,8 +3,8 @@
 > [**BOJ 작업**](https://www.acmicpc.net/problem/2056)
 ## ☝️ Issue
 > Issue to Check   
-> When you needs the results everytime after BFS   
-> and you'd like to get the answer from those again,      
+> When you need the results everytime after BFS   
+> and you'd like to get the answer from it again,      
 > Figure out the max value on a single BFS case       
 > and Save that result.   
 > Repeat that process on every BFS     
