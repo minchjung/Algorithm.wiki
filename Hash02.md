@@ -20,8 +20,8 @@ Hash는 자바스크립트 good!!
  `[{재생수 : 900, 인덱스 : 2},{},...,{토탈 : 3100, 인덱스 : -1}],`  
  `.. ]`    
 
-4). 여기서 `인덱스=-1`은 `filter`하고,  
-`reduce`안에 `map`을 돌려 인덱스만 순서대로 뽑아 return!!  
+4). 여기서 토탈 정보로 sorting하고 `인덱스=-1`은 `filter`!!    
+그리고, `reduce`안에 `map`을 돌려 인덱스만 순서대로 뽑아 return!!  
 
 #### :crossed_fingers: Source Code by JS
 ```js
