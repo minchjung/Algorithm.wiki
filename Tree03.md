@@ -40,7 +40,6 @@ int* 포인터 형태로 vector 길이를 계산해주고 사용할 수 있는�
 왜 그런지 모르겠지만 잘못된 값을 가져올때가 많아서.. 배열을 하나더 두었다.      
 (아직 포인터와 반복자 사용이 미숙해서 그럴테지만ㅠ)  
     
-```
 #### :+1:  Source Code Cpp 
 ```cpp
 #include <bits/stdc++.h>
@@ -121,3 +120,40 @@ rl.on('line', function (line) {
   process.exit();
 });
 
+```js
+
+let input = [];
+const readline = require('readline');
+const rl = readline.createInterface({
+  input: process.stdin,
+  output: process.stdout
+});
+
+rl.on('line', function (line) {
+  input.push(line)
+})
+  .on('close', function () {
+  const N = Number(input[0]);
+  const inOrder = input[1].split(" ").map(Number);
+  const postOrder = input[2].split(" ").map(Number);
+
+  let root = ""
+  const preOrder = (is, ie, ps, pe) => {
+
+    if( is > ie || ps > pe ) return
+    root += (postOrder[pe] + " ")
+    const sliceIdx = inOrder.indexOf(postOrder[pe]);
+
+    preOrder( is, sliceIdx-1, ps, ps + sliceIdx - is-1 );
+    preOrder( sliceIdx+1, ie, ps + sliceIdx - is, pe -1);
+    return
+  }
+
+  preOrder(0, inOrder.length -1 , 0, postOrder.length -1);
+  console.log(root)
+  console.log()
+  
+  process.exit();
+});
+
+```
