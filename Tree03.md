@@ -99,26 +99,7 @@ preOrder(inOrder, postOrder)
 console.log(root.join(" "))
 ```
 #### :record_button:  JS - readline
-```js
-let input = [];
-const readline = require('readline');
-const rl = readline.createInterface({
-  input: process.stdin,
-  output: process.stdout
-});
 
-rl.on('line', function (line) {
-  input.push(line)
-})
-  .on('close', function () {
-  const N = Number(input[0]);
-  const inOrder = input[1].split(" ").map(Number);
-  const postOrder = input[2].split(" ").map(Number);
-    ...
-    ...
-    ...
-  process.exit();
-});
 
 ```js
 
