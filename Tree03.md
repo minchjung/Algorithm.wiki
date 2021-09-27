@@ -1,5 +1,5 @@
 ## Graph - Tree BOJ[G3] 2263 트리의 순회 
-#### :lock: : Issue 
+#### :point_up_2: 들어가기 앞서 ... 
 자바스크립트 Stack Size Exceed 
 입출력 관련된 문제라 'fs' 모듈 보다 'readline'을 권장한다.      
 라고 질문 공지에 올라와 있다..   
@@ -32,32 +32,34 @@ root(후위 순회 마지막 값)을
 지금 하고 있는 과정이  
 root -> leaf 이기 때문에 당연한 결과이다.   
 
-#### Javascript Call Stack Size Exceed 
+#### :lock:  배열 에서 특정 요소 index 찾기 by CPP 
 
 자바스크립트는 `indexOf`, `includes`로   
 배열의 특정 요소의 위치를 찾아낼 수 있기 때문에  
 중위 순회에서 root의 위치를 알아내기가 수월하다..    
-(python도 동일하다)   
+(python indexOf 동일)   
 
-CPP는 vector로 find(시작, 끝, 찾을 요소) 형태로 찾을 수 있다.  
-(배열은 불가능)    
-그러나, 위치 값이 iterator이기 때문에,  
+CPP는 vector로 find(시작, 끝, 찾을 요소) 형태로 찾을 수 있는데...  
+내가 잘 못하겠다 ㅠ    
+반환 값이 iterator라,    
 int 인덱스로 바로 사용할 수 없다  
 
-int* 포인터 형태로 vector 길이를 계산해주고 사용할 수 있는데,  
-왜 그런지 모르겠지만 잘못된 값을 가져올때가 많아서.. 배열을 하나더 두었다.      
-(아직 포인터와 반복자 사용이 미숙해서 그럴테지만ㅠ)  
+int* 포인터 형태로 vector 길이를 계산해주고 사용할 수 있는데,    
+포인터와 반복자 사용이 미숙해서 ㅠ    
+잘못된 값을 가져 올때가 많아..    
+그냥 배열을 하나 더 두었다.      
     
-#### :paintbrush: 자바스크립트 call stack size exceed 
+#### ::love_you_gesture: 잠깐만!!  
 ~~나중에 이불킥 할 수 있겠지만 지금 떠오르는 추측성 생각들을 적어보고자 한다~~  
 백준에서 js 문제풀이가 issue가 된다.  
-자바스크립트 연습을 위해 문제 풀이 풀다가도      
+최근 자바스크립트 연습을 위해 문제를 풀고 있지만,        
 다른 언어를 찾게 된다.    
 
 그래프, 트리, 정렬, 시뮬레이션을 중점적으로 연습해 보았는데   
 테스트를 돌리면 call stack size exceed를 만나게 된다.  
+#### :love_you_gesture: Javascript call stack size exceed  
+nodeJS stack 과 heap 영역은 v8 엔진에서 담당한다고 한다.  
 
-백준은 node v8 엔진을 사용한다.
 v8 stack-size는 확인해본 결과  
 984kb default 인듯하다 
 우분투20.04는 v8 stack-size 984kb
@@ -68,20 +70,39 @@ v8 stack-size는 확인해본 결과
 4byte *3 *1e5 = 약1.2mB  
 
 return 되기 전에 각각의 변수들은 이름은 같지만  
-다른 메모리에 자리 잡아 그때 그 상황에 맞는 연산 값을 할당 하고 있을 것이다.    
-함수 자체가 메모리를 따로 차지해서 변수를 두고 있기 때문이고,  
-  
-고차함수 와 outter function의 inner function을 생각해보면   
-당연하다고 볼 수 있다.   
-~~아니면 return 되고 값이 바뀌기 전 값을 활용하는 재귀 프로세스가 의미가 없을테니..~~   
+다른 메모리에 자리 잡아 그때 그 상황에 맞는 연산 값을 할당 하고 있을 텐데       
 
-자세한 이유는 조금 더 살펴 봐야겠지만 재귀 연산이 필요 하거나,   
-stack 영역에 할당된 값이 해제 되기 전,   
-적어도 10만개의 원시타입 값이 쌓이게 되면,  
-stack size exceed 유념해야 하는 것은 확실해 보인다.
+함수가 호출될때 node runtime에서는 호출 스택으로   
+호출 함수 자체가 stack 영역에 쌓이게 된다.    
+즉, 아무 연산 없이 함수를 재귀적으로 호출만 해도 stack overflow가 날 수 있다. 
 
-#### fs 모듈 과 readline 차이 
+아래 참조 글과 영상에서 알 수 있었던것이   
+nodejs 는 비동기로 시작해서 비동기로 끝난다  
+single thread non-block 으로  
+if문 조차도 콜백 함수로 처리 된다고 .. 한다...    
 
+   
+뭘 해도 일단 호출 함수 스택이 쌓이고 있다고   
+볼 수 있을 것 같다?      
+~~그래서 이름이 call stack size 인가 하는 생각도 든다.~~    
+[Event Loop 참조 영상](https://www.youtube.com/watch?time_continue=658&v=8aGhZQkoFbQ&feature=emb_logo)    
+[NodeJS 동작 원리](https://medium.com/@vdongbin/node-js-%EB%8F%99%EC%9E%91%EC%9B%90%EB%A6%AC-single-thread-event-driven-non-blocking-i-o-event-loop-ce97e58a8e21)  
+
+여기다..  
+fs 모듈을 이용해     
+입력 사항을 받으면     
+이런 문제가 생길 수 있다.  
+
+입력 사항이 10만개가 들어 올 수도 있다.(정말 많다!)    
+그러면 그냥 입력만 받다가 stack size를 넘긴다.    
+그래서 fs 로 입력 받지 않기를 권장 하나 싶지만.    
+readline로 똑같다..   
+
+node Runtime의 입출력(I/O) 지원은 libuv에서 동작하는데    
+둘 다 동작 방식이 (이벤트루프-콜백함수)로 같은 것 이다.    
+
+heavy한 문제는  
+js를 접어 두는게 일단은 ㅠ 좋아 보인다 .ㅠ  
 
 
 #### :+1:  Source Code Cpp 
