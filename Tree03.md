@@ -158,10 +158,12 @@ stack size를 늘리면 안되나?
 [이미 누군가가 요청을 하지만 ... 대답없는 그대..](https://www.acmicpc.net/board/view/71516)  
 
 
-결론적으로..  
-우선은..  
-heavy한 문제를  
+우선은 조금 heavy한 문제를  
 js로 다루지 않아야 ㅠ 할 것 같다.  
+문제 티어가 올라갈 수록 자바스크립트 제출 상황은  
+너무 횡..하다 ㅠ  
+map, reduce, filter 체인이 넘흐으나 재미진데  
+아쉽드아 ㅠ   
 
 [백준 nodejs Runtime error 상황별 주의 사항 reference 글!](https://hanch-dev.tistory.com/4)
 
