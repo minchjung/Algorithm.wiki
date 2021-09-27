@@ -85,8 +85,9 @@ nodeJs에서 non-block 비동기 처리로 이를 구현한다고 한다.
 
 그래서, event-loop 와 callback 함수로 많은 내장 모듈이 구성되 있고     
 심지어 if문 조차도 콜백 함수로 처리 된다고 ... 한다..        
-[Event Loop 참조 영상](https://www.youtube.com/watch?time_continue=658&v=8aGhZQkoFbQ&feature=emb_logo)    
-[Node Runtime Env](https://www.youtube.com/watch?v=XUSHH0E-7zk&t=197s)  
+[EventLoop 설명](https://www.youtube.com/watch?time_continue=658&v=8aGhZQkoFbQ&feature=emb_logo)    
+[Node Runtime Env 설명](https://www.youtube.com/watch?v=XUSHH0E-7zk&t=197s)  
+[Node non-blocking 설명](https://www.youtube.com/watch?v=jOupHNvDIq8&t=69s)  
 [Node 동작 원리](https://medium.com/@vdongbin/node-js-%EB%8F%99%EC%9E%91%EC%9B%90%EB%A6%AC-single-thread-event-driven-non-blocking-i-o-event-loop-ce97e58a8e21)    
    
 ~~뭘 해도 호출 스택은 쌓이고 있다~~    
