@@ -69,40 +69,40 @@ v8 stack-size는 확인해본 결과
 10만번 호출시 가볍게 stack-size를 넘긴다.  
 4byte *3 *1e5 = 약1.2mB  
 
-return 되기 전에 각각의 변수들은 이름은 같지만  
-다른 메모리에 자리 잡아 그때 그 상황에 맞는 연산 값을 할당 하고 있을 텐데       
+재귀 호출시 각각의 변수들은 이름은 같지만  
+다른 메모리에 자리 잡아 그때 그 상황에 맞는 연산 값을 할당 하기 때문일 것   
 
-함수가 호출될때 node runtime에서는 호출 스택으로   
-호출 함수 자체가 stack 영역에 쌓이게 된다.    
+하지만!! 더 중요한 사실은           
+함수가 호출될때 node runtime 환경에서는     
+호출 함수 자체가 stack 영역에 쌓이게 된다.(호출 스택)     
 즉, 아무 연산 없이 함수를 재귀적으로 호출만 해도 stack overflow가 날 수 있다. 
 
-아래 참조 글과 영상에서 알 수 있었던것이   
-nodejs 는 비동기로 시작해서 비동기로 끝난다  
-single thread non-block 으로  
-if문 조차도 콜백 함수로 처리 된다고 .. 한다...    
-
-   
-뭘 해도 일단 호출 함수 스택이 쌓이고 있다고   
-볼 수 있을 것 같다?      
-~~그래서 이름이 call stack size 인가 하는 생각도 든다.~~    
+아래 참조 글과 영상에서 많이 배우게 되었는데     
+nodejs 는 비동기로 시작해서 비동기로 끝나며      
+single thread non-block 처리로 이를 구현하고 있다고 한다.      
+if문 조차도 콜백 함수로 처리 된다고 ...      
 [Event Loop 참조 영상](https://www.youtube.com/watch?time_continue=658&v=8aGhZQkoFbQ&feature=emb_logo)    
-[NodeJS 동작 원리](https://medium.com/@vdongbin/node-js-%EB%8F%99%EC%9E%91%EC%9B%90%EB%A6%AC-single-thread-event-driven-non-blocking-i-o-event-loop-ce97e58a8e21)  
+[NodeJS 동작 원리](https://medium.com/@vdongbin/node-js-%EB%8F%99%EC%9E%91%EC%9B%90%EB%A6%AC-single-thread-event-driven-non-blocking-i-o-event-loop-ce97e58a8e21)    
+   
+~~뭘 해도 호출 스택은 쌓이고 있다~~    
+~~그래서 call stack size error 인가 하는 생각도 든다.~~    
 
-여기다..  
-fs 모듈을 이용해     
-입력 사항을 받으면     
-이런 문제가 생길 수 있다.  
+거기다..  
+fs 모듈을 이용해 입력을 받으면        
+입력 사항이 10만개가 넘을때  
+그냥 입력만 받다가 stack size를 넘긴다.          
+(10만이 넘는 입력 사항은 정말 많았던 것 같다!)  
 
-입력 사항이 10만개가 들어 올 수도 있다.(정말 많다!)    
-그러면 그냥 입력만 받다가 stack size를 넘긴다.    
-그래서 fs 로 입력 받지 않기를 권장 하나 싶지만.    
-readline로 똑같다..   
+그래서 fs로 입력 받지 않기를 권장 하나 싶지만.    
+개인적인 생각으로 readline 또한 다르지 않다..     
 
-node Runtime의 입출력(I/O) 지원은 libuv에서 동작하는데    
-둘 다 동작 방식이 (이벤트루프-콜백함수)로 같은 것 이다.    
+node Runtime의 입출력(I/O) 지원은 libuv에서 이루어 진다 하는데       
+둘 다 동작 방식이 (이벤트루프-콜백함수 로) 같기 때문이다.        
 
-heavy한 문제는  
-js를 접어 두는게 일단은 ㅠ 좋아 보인다 .ㅠ  
+결론적으로..  
+우선은..  
+heavy한 문제를  
+js로 다루지 않아야 ㅠ 할 것 같다.  
 
 
 #### :+1:  Source Code Cpp 
