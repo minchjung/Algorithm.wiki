@@ -60,7 +60,7 @@ int* 포인터 형태로 vector 길이를 계산해 사용 가능하다 하는�
 테스트를 돌리면 call stack size exceed를 꼬오오옥 만나게 된다.  
 결국 다른 언어로 최종 제출하게 된다.ㅠ      
   
-#### :love_you_gesture: Javascript call stack size exceed  
+#### :love_you_gesture: call stack size exceed  
 nodeJS stack 과 heap 영역은 v8 엔진에서 담당한다고 한다.  
 
 v8 stack-size는 확인해본 결과  
