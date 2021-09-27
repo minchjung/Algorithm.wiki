@@ -201,8 +201,9 @@ ll로 바꿔주면 그냥 끝난다 (js 와 python은 정수형 타입이 필요
 적어도 조건을 힌트로 뭔가 계산하고 예측해보는 재미가 있다    
 어쨌든 장단이 있겠지만  
 나는 백준 문제 풀이를 조금 더 선호하는 것 같다.  
-그래도 js는 programmers로..  
 [백준 nodejs Runtime error 상황별 주의 사항 reference 글!](https://hanch-dev.tistory.com/4)
+
+하지만! js는 programmers로..  
 
 #### :+1:  Source Code Cpp 
 ```cpp
