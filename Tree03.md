@@ -164,8 +164,20 @@ stack size를 늘리면 안되나?
 js로 다루지 않아야 ㅠ 할 것 같다.  
 문제 티어가 올라갈 수록 자바스크립트 제출 상황은  
 너무 횡..하다 ㅠ  
-map, reduce, filter 체인이 넘흐으나 재미진데  
-아쉽드아 ㅠ   
+~~map, reduce, filter 체인이 넘흐으나 재미진데  
+아쉽드아 ㅠ~~  
+
+programmers 문제는 아직 까지 call stack Runtime Error를    
+받아 보지 못한것 같다.(물론 많이 안해봤다 ㅠ)     
+그리고 불과 몇 달전 만 해도   
+javascript 언어를 클릭 하는 순간  
+문제 수가 굉장히 많이 사라졌던것 기억이 있었는데  
+(~~잘 못 알수도 있지만 내 기억에 너무 선명해서리..~~) 
+지금 총 문제에서 30개 정도 밖에 차이가 나지 않는다    
+
+고로, 자바스크립로 알고리즘 문제 풀이를 하고 싶다면  
+programmers 에서 연습하는게 조금 더 좋아 보인다.  
+
 
 [백준 nodejs Runtime error 상황별 주의 사항 reference 글!](https://hanch-dev.tistory.com/4)
 
