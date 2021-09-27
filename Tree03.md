@@ -52,11 +52,13 @@ int* 포인터 형태로 vector 길이를 계산해 사용 가능하다 하는�
 #### :love_you_gesture: 잠깐만!!  
 ~~나중에 이불킥 할 수 있겠지만 지금 떠오르는 추측성 생각들을 적어보고자 한다~~  
 백준에서 js 문제풀이가 issue가 된다.  
-최근 자바스크립트 연습을 위해 문제를 풀고 있지만,        
-결국 다른 언어로 최종 제출하게 된다.ㅠ      
+최근 자바스크립트 연습을 위해 문제를 풀고 있는데,  
+~~이놈의~~ Call stack size exceed 때문에..ㅠ ~~미취이ㅣㄹ 지경이다~~        
 
 그래프, 트리, 정렬, 시뮬레이션을 중점적으로 연습해 보았는데   
-테스트를 돌리면 call stack size exceed를 만나게 된다.  
+테스트를 돌리면 call stack size exceed를 꼬오오옥 만나게 된다.  
+결국 다른 언어로 최종 제출하게 된다.ㅠ      
+  
 #### :love_you_gesture: Javascript call stack size exceed  
 nodeJS stack 과 heap 영역은 v8 엔진에서 담당한다고 한다.  
 
