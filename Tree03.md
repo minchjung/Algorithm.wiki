@@ -104,6 +104,7 @@ node Runtime의 입출력(I/O) 지원은 libuv에서 이루어 진다 하는데
 heavy한 문제를  
 js로 다루지 않아야 ㅠ 할 것 같다.  
 
+[백준 nodejs Runtime error 상황별 주의 사항 reference 글!](https://hanch-dev.tistory.com/4)
 
 #### :+1:  Source Code Cpp 
 ```cpp
@@ -148,7 +149,7 @@ let input = fs.readFileSync("/dev/stdin").toString().trim().split("\n");
 const N= Number(input[0]);
 const inOrder = input[1].split(" ").map(ele => Number(ele))
 const postOrder = input[2].split(" ").map(ele => Number(ele))
-let root = [] // <-- 배열을 안두고 문자열로 저장해서 출력 or 바로 출력해도 동일한 Runtime Error 
+let root = [] //
 
 const preOrder = (inO, postO) => {
   if(inO.length < 1 || postO.length < 1){
@@ -157,15 +158,13 @@ const preOrder = (inO, postO) => {
   root.push(postO[postO.length -1]);
   const slicIdx = inO.indexOf(postO[postO.length -1]);
 
-  preOrder( inO.slice(0, slicIdx), postO.slice(0, slicIdx) ); // slicing으로 배열을 넘겨서 그런줄 알고
-  preOrder( inO.slice(slicIdx+1), postO.slice(slicIdx, -1) ); // 인덱스로 바꿔서 재귀를 해준것이 아래 코드지만, 결론은 동일 
+  preOrder( inO.slice(0, slicIdx), postO.slice(0, slicIdx) ); 
+  preOrder( inO.slice(slicIdx+1), postO.slice(slicIdx, -1) ); 
 }
 preOrder(inOrder, postOrder)
 console.log(root.join(" "))
 ```
 #### :record_button:  JS - readline
-
-
 ```js
 
 let input = [];
