@@ -84,6 +84,7 @@ node runtime 환경에서는 함수가 호출될때
 그래서, event-loop 와 callback 함수로 많은 내장 모듈이 구성되 있고     
 심지어 if문 조차도 콜백 함수로 처리 된다고 ... 한다..   
 
+#### :raised_hand_with_fingers_splayed: Node.js
 아래 참조 글과 영상에서 많이 배우게 되었는데     
 nodejs 는 비동기로 시작해서 비동기로 끝나며      
 자바스크립트 single thread의 작업 처리 한계성을     
@@ -137,7 +138,7 @@ callback으로 부터 받아와
 [Node Runtime Env 설명](https://www.youtube.com/watch?v=XUSHH0E-7zk&t=197s)  
 [Node non-blocking 설명](https://www.youtube.com/watch?v=jOupHNvDIq8&t=69s)  
 [Node 동작 원리](https://medium.com/@vdongbin/node-js-%EB%8F%99%EC%9E%91%EC%9B%90%EB%A6%AC-single-thread-event-driven-non-blocking-i-o-event-loop-ce97e58a8e21)    
-   
+#### :pinching_hand: 백준 입력 사항 by fs 모듈 and readline
 어찌 되었든   
 ~~뭘 해도 호출 스택은 쌓이고 있다~~   
 ~~그래서 stack overflow가 유명한가?? 싶기도 하다??~~        
