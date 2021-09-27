@@ -80,8 +80,11 @@ v8 stack-size는 확인해본 결과
 
 아래 참조 글과 영상에서 많이 배우게 되었는데     
 nodejs 는 비동기로 시작해서 비동기로 끝나며      
-single thread non-block 처리로 이를 구현하고 있다고 한다.      
-if문 조차도 콜백 함수로 처리 된다고 ...      
+자바스크립트 single thread의 작업 처리 한계성을     
+nodeJs에서 non-block 비동기 처리로 이를 구현한다고 한다.          
+
+그래서, event-loop 와 callback 함수로 많은 내장 모듈이 구성되 있고     
+심지어 if문 조차도 콜백 함수로 처리 된다고 ... 한다..        
 [Event Loop 참조 영상](https://www.youtube.com/watch?time_continue=658&v=8aGhZQkoFbQ&feature=emb_logo)    
 [NodeJS 동작 원리](https://medium.com/@vdongbin/node-js-%EB%8F%99%EC%9E%91%EC%9B%90%EB%A6%AC-single-thread-event-driven-non-blocking-i-o-event-loop-ce97e58a8e21)    
    
