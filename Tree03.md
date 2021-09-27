@@ -1,4 +1,4 @@
-## Graph - Tree BOJ[G3] [2263 트리의 순회](https://www.acmicpc.net/problem/2253)   
+## Graph - Tree BOJ[G3] 2263 [트리의 순회](https://www.acmicpc.net/problem/2253)   
 #### :point_up_2: 들어가기 앞서 ... 
 자바스크립트 Stack Size Exceed 
 입출력 관련된 문제라 'fs' 모듈 보다 'readline'을 권장한다.      
