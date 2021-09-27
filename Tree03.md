@@ -135,8 +135,9 @@ callback으로 부터 받아와
 [Node 동작 원리](https://medium.com/@vdongbin/node-js-%EB%8F%99%EC%9E%91%EC%9B%90%EB%A6%AC-single-thread-event-driven-non-blocking-i-o-event-loop-ce97e58a8e21)    
    
 어찌 되었든   
-~~뭘 해도 호출 스택은 쌓이고 있다~~    
+~~뭘 해도 호출 스택은 쌓이고 있다~~ 
 ~~그래서 call stack size error 인가 하는 생각도 든다.~~    
+ 그것도 다른 Runtime 환경 보다 더 많이!!많이!!   
 
 거기다..  
 fs 모듈을 이용해 입력을 받으면        
