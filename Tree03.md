@@ -77,19 +77,64 @@ v8 stack-size는 확인해본 결과
 호출 함수 자체가 stack 영역에 쌓이게 된다.(호출 스택)     
 즉, 아무 연산 없이 함수를 재귀적으로 호출만 해도 stack overflow가 쉽게 날 수 있다.   
 stack size가 요구 하는 수준에 비해 턱 없이 작다..ㅠ   
+그래서, event-loop 와 callback 함수로 많은 내장 모듈이 구성되 있고     
+심지어 if문 조차도 콜백 함수로 처리 된다고 ... 한다..   
 
 아래 참조 글과 영상에서 많이 배우게 되었는데     
 nodejs 는 비동기로 시작해서 비동기로 끝나며      
 자바스크립트 single thread의 작업 처리 한계성을     
 nodeJs에서 non-block 비동기 처리로 이를 구현한다고 한다.          
+thread가 하나고 call stack도 하나인 거다  
 
-그래서, event-loop 와 callback 함수로 많은 내장 모듈이 구성되 있고     
-심지어 if문 조차도 콜백 함수로 처리 된다고 ... 한다..        
+그래서 다른 Runtime 환경에서도 호출스택이 쌓이겠지만  
+멀티 스레드로 stack영역을 쪼개서 사용할 수 있기 때문에??    
+(그럴거다 아마??;;).    
+다른 함수가 처리되어 끝나기를 기다리는 blocking 상황에서  
+상대적으로 더 자유롭다.~~(맞을거다??)~~     
+
+단일 프로세스에서 이미 메모리 할당이 될텐데(폰노이만)     
+(동적 할당이 물론 가능 하지만)    
+기본 적으로 할당된 메모리를 다중 스레드가     
+나눠서 사용하는 구조일 거다.( 아닐 수도 )      
+
+결국, 멀티 스레드 지원시 스택 영역을 각각의 스레드가  
+따로 가지기 때문에 호출 스택이 사라질때까지 blocking 되는  
+상황이 적을것으로 예상할 수 있을것 같다.         
+
+반면에 자바스크립트는 콜 스택이 하나로  
+호출 스택이 비워지길 기다리는 blocking 상태가  
+프로세스 자체에서 다른 과정 보다 더 자주 발생 할 수 있다.  
+
+그나마 브라우저 환경이 아닌    
+nodejs로 이 하나 뿐인 call stack 영역을  
+효율적으로 관리하는 것으로 보인다.   
+
+일단 지금 당장 처리 해야될 과정이 있는데  
+스택영역이 비었는지..  
+지금 이 함수를 호출해서 스택 영역에 올려도 되는지  
+체크하고 관리하는 eventloop 가 존재하고  
+
+이 과정이 뒤에 모든 과정을 blocking 할 수 있기 때문에  
+필요마다 비동기화 처리하고 또 다른 처리 과정을 다시 eventloop의 
+Que 에서 선입선출로 꺼내서    
+또 스택 영역에 호출스택을 쌓아도 되는지  
+체크하고 비동기 처리...하는     
+~~무한?~~ loop 구조로 해석할 수 있을 것 같다.    
+
+그리고 각각의 비동기 과정 처리 여부를   
+callback으로 부터 받아와   
+최종적으로 호출 스택에서 회수하기 때문에!!  
+
+비동기화 처리가 굉장히 많은 node runtime 환경은   
+다른 곳보다 호출스택 이라는 것 자체가  
+작업 관리의 효율성에서 굉장히 중요한 측면인 것만은 분명하다!!   
+     
 [EventLoop 설명](https://www.youtube.com/watch?time_continue=658&v=8aGhZQkoFbQ&feature=emb_logo)    
 [Node Runtime Env 설명](https://www.youtube.com/watch?v=XUSHH0E-7zk&t=197s)  
 [Node non-blocking 설명](https://www.youtube.com/watch?v=jOupHNvDIq8&t=69s)  
 [Node 동작 원리](https://medium.com/@vdongbin/node-js-%EB%8F%99%EC%9E%91%EC%9B%90%EB%A6%AC-single-thread-event-driven-non-blocking-i-o-event-loop-ce97e58a8e21)    
    
+어찌 되었든   
 ~~뭘 해도 호출 스택은 쌓이고 있다~~    
 ~~그래서 call stack size error 인가 하는 생각도 든다.~~    
 
