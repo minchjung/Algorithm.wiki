@@ -84,7 +84,7 @@ node runtime 환경에서는 함수가 호출될때
 그래서, event-loop 와 callback 함수로 많은 내장 모듈이 구성되 있고     
 심지어 if문 조차도 콜백 함수로 처리 된다고 ... 한다..   
 
-#### :raised_hand_with_fingers_splayed: Node.js
+#### :love_you_gesture: Node.js
 아래 참조 글과 영상에서 많이 배우게 되었는데     
 nodejs 는 비동기로 시작해서 비동기로 끝나며      
 자바스크립트 single thread의 작업 처리 한계성을     
@@ -138,7 +138,7 @@ callback으로 부터 받아와
 [Node Runtime Env 설명](https://www.youtube.com/watch?v=XUSHH0E-7zk&t=197s)  
 [Node non-blocking 설명](https://www.youtube.com/watch?v=jOupHNvDIq8&t=69s)  
 [Node 동작 원리](https://medium.com/@vdongbin/node-js-%EB%8F%99%EC%9E%91%EC%9B%90%EB%A6%AC-single-thread-event-driven-non-blocking-i-o-event-loop-ce97e58a8e21)    
-#### :pinching_hand: 백준 입력 사항 by fs 모듈 and readline
+#### :love_you_gesture: 백준 입력 사항 by fs 모듈 and readline
 어찌 되었든   
 ~~뭘 해도 호출 스택은 쌓이고 있다~~   
 ~~그래서 stack overflow가 유명한가?? 싶기도 하다??~~        
@@ -176,10 +176,7 @@ javascript 언어를 클릭 하는 순간
 (당시에 알고리즘 풀이 언어 고민을 많이 해서.. ~~기억이 선명~~)       
 지금 총 문제에서 30개 정도 밖에 차이가 나지 않는다      
 
-고로, 자바스크립로 알고리즘 문제 풀이를 하고 싶다면  
-programmers 에서 연습하는게 조금 더 좋아 보인다.  
-
-#### 백준 vs programmers
+#### :love_you_gesture:  백준 vs programmers
 문제 수준은 감히 내가 어찌 평가할 수 있냐만은       
 내 기준에 너무 명확한 차이는  
 programmers 문제들 중 ~  
