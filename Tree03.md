@@ -200,7 +200,7 @@ runtime error 떠서 좌뇌가 허공을 가르고
 
 장단이 있겠지만  
 나는 백준 문제 풀이를 조금 더 선호하는 것 같다.   
-[백준 nodejs Runtime error 상황별 주의 사항 reference 글!](https://hanch-dev.tistory.com/4)
+[백준 nodejs Runtime error 상황별 주의 사항 참고 글](https://hanch-dev.tistory.com/4)  
 하지만!   
 javascript는 일단 programmers로..  
 
