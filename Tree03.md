@@ -60,7 +60,7 @@ int* 포인터 형태로 vector 길이를 계산해 사용 가능하다 하는�
 테스트를 돌리면 call stack size exceed를 꼬오오옥 만나게 된다.  
 결국 다른 언어로 최종 제출하게 된다.ㅠ      
 ~~(재귀가 거의 불가능하다)~~  
-#### :love_you_gesture: call stack size exceed  
+#### :love_you_gesture: Maximum stack size exceed  
 nodeJS stack 과 heap 영역은 v8 엔진에서 담당한다고 한다.  
 v8 stack-size는 확인해본 결과  
 984kb default 인듯하다   
@@ -85,7 +85,7 @@ node runtime 환경에서는 함수가 호출될때
 event-loop 와 callback 함수로 많은 내장 모듈이 구성되 있고     
 심지어 if문 조차도 콜백 함수로 처리 된다고 ... 한다..   
 
-#### :love_you_gesture: CS고찰 with nodeJS
+#### :love_you_gesture: CS고찰 with NodeJS
 아래 참조 글과 영상에서 많이 배우게 되었는데     
 nodejs 는 비동기로 시작해서 비동기로 끝나며      
 자바스크립트 single thread의 작업 처리 한계성을     
@@ -137,7 +137,7 @@ cpu 자체를 여러개 두는 쿼드코어 등의 현재 하드웨어 기술을
 따로 가지기 때문에    
 하나의 과정이 사라질 때까지 blocking 되는    
 상황이 적을 것이다.             
-#### nodeJS running all with javascript
+#### :love_you_gesture:  NodeJS running all with javascript
 반면에 자바스크립트는 콜 스택이 하나로  
 호출 스택이 비워지길 기다리는 blocking 상태가  
 프로세스 자체에서 다른 과정 보다 더 자주 발생 할 수 있다.  
