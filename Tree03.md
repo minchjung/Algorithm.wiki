@@ -168,11 +168,7 @@ callback으로 부터 받아와
 비동기화 처리가 굉장히 많은 node runtime 환경은   
 다른 곳보다 호출 스택 이라는 것 자체가  
 작업 관리의 효율성에서 굉장히 중요한 측면인 것 만은 분명해 보인다!!   
-     
-[EventLoop 설명](https://www.youtube.com/watch?time_continue=658&v=8aGhZQkoFbQ&feature=emb_logo)    
-[Node Runtime Env 설명](https://www.youtube.com/watch?v=XUSHH0E-7zk&t=197s)  
-[Node non-blocking 설명](https://www.youtube.com/watch?v=jOupHNvDIq8&t=69s)  
-[Node 동작 원리](https://medium.com/@vdongbin/node-js-%EB%8F%99%EC%9E%91%EC%9B%90%EB%A6%AC-single-thread-event-driven-non-blocking-i-o-event-loop-ce97e58a8e21)    
+
 #### :love_you_gesture: 백준 입력 사항 by fs and readline
 어찌 되었든   
 ~~뭘 해도 호출 스택은 쌓이고 있다~~   
@@ -246,9 +242,15 @@ runtime error 떠서 좌뇌가 허공을 가르고
 
 장단이 있겠지만  
 나는 백준 문제 풀이를 조금 더 선호하는 것 같다.   
-[백준 nodejs Runtime error 상황별 주의 사항 참고 글](https://hanch-dev.tistory.com/4)  
+
 하지만!   
 javascript는 일단 programmers로..  
+[백준 nodejs Runtime error 상황별 주의 사항 참고 글](https://hanch-dev.tistory.com/4)  
+     
+[EventLoop 설명](https://www.youtube.com/watch?time_continue=658&v=8aGhZQkoFbQ&feature=emb_logo)    
+[Node Runtime Env 설명](https://www.youtube.com/watch?v=XUSHH0E-7zk&t=197s)  
+[Node non-blocking 설명](https://www.youtube.com/watch?v=jOupHNvDIq8&t=69s)  
+[Node 동작 원리](https://medium.com/@vdongbin/node-js-%EB%8F%99%EC%9E%91%EC%9B%90%EB%A6%AC-single-thread-event-driven-non-blocking-i-o-event-loop-ce97e58a8e21)    
 
 #### :+1:  Source Code Cpp 
 ```cpp
