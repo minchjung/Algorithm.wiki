@@ -227,6 +227,7 @@ cpp나 java로 짜면 무심코 정수형을
 int로 타입 설정하고      
 runtime error 떠서 좌뇌가 허공을 가르고   
 시간이 공중 분해 되는 경험을 누구나 한번은 경험하지 않았을까 싶다      
+~~알고나면 정말 분하다.. exponential(시간 소비)*10 정도 됨= 욕나옴~~  
 
 type error 뭐 그런거 없다  
 그냥 Runtime Error 끝이다.    
