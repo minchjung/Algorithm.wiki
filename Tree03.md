@@ -62,22 +62,20 @@ int* 포인터 형태로 vector 길이를 계산해 사용 가능하다 하는�
 ~~(재귀가 거의 불가능하다)~~  
 #### :love_you_gesture: call stack size exceed  
 nodeJS stack 과 heap 영역은 v8 엔진에서 담당한다고 한다.  
-
 v8 stack-size는 확인해본 결과  
 984kb default 인듯하다   
 우분투20.04 v8 stack-size 984kb   
-
-그렇다면 여기서  
+   
 3개 int변수를 재귀적으로 호출해서 값을 바꾸면,    
-10만번 호출시 가볍게 stack-size를 넘긴다.  
+10만번 호출시 가볍게 stack-size를 넘기게 된다.    
 4byte *3 *1e5 = 약1.2MB    
 
 재귀 호출시 각각의 변수들은 이름은 같지만  
-다른 메모리에 자리 잡아 그때 그 상황에 맞는 연산 값을 할당 하기 때문일 것   
+다른 메모리에 자리 잡아   
+그때 그 상황에 맞는 연산 값을 할당 하기 때문일 것   
 
 하지만!! 여기서 문제는 call-stack-size 이다!             
 정확히 stack 과 call stack이 구분되어 사용되는지는 모르겠지만  
-
 node runtime 환경에서는 함수가 호출될때        
 호출 함수의 호출 log가 call- stack 영역에 쌓이게 된다. (호출 스택)       
 즉, 아무 연산 없이 함수를 재귀적으로 호출만 해도 stack overflow가 쉽게 날 수 있다.   
