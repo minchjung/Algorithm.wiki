@@ -75,9 +75,11 @@ v8 stack-size는 확인해본 결과
 그때 그 상황에 맞는 연산 값을 할당 하기 때문일 것   
 
 하지만!! 여기서 문제는 call-stack-size 이다!             
-정확히 stack 과 call stack이 구분되어 사용되는지는 모르겠지만  
+~~정확히 stack 과 call stack이 구분되어 사용되는지는 모르겠지만~~  
+동일하게 사용된다.  
+그냥 stack이 하나다    
 node runtime 환경에서는 함수가 호출될때        
-호출 함수의 호출 log가 call- stack 영역에 쌓이게 된다. (호출 스택)       
+호출 함수의 호출 log (주소값) call- stack 영역에 쌓이게 된다. (호출 스택)       
 즉, 아무 연산 없이 함수를 재귀적으로 호출만 해도 stack overflow가 쉽게 날 수 있다.   
 그래서, event-loop 와 callback 함수로 많은 내장 모듈이 구성되 있고     
 심지어 if문 조차도 콜백 함수로 처리 된다고 ... 한다..   
