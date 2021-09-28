@@ -193,16 +193,16 @@ cpp나 java로 짜면 무심코 정수형을
 int로 타입 설정하고      
 runtime error 떠서 좌뇌가 허공을 가르고   
 시간이 공중 분해 되는 경험을 누구나 한번은 경험하지 않았을까 싶다      
-ll로 바꿔주면 그냥 끝난다 (js 와 python은 정수형 타입이 필요 없으니.. 괜찮음)    
  ~~(약간 분했었다)~~ ~~(그래서 싫다 ㅠ)~~
 
 백준도 물론 유사 상황이 있지만,   
-적어도 조건을 힌트로 뭔가 계산하고 예측해보는 재미가 있다    
-어쨌든 장단이 있겠지만  
-나는 백준 문제 풀이를 조금 더 선호하는 것 같다.  
-[백준 nodejs Runtime error 상황별 주의 사항 reference 글!](https://hanch-dev.tistory.com/4)
+적어도 조건을 힌트로 뭔가 계산하고 예측해서 변수 타입을 설정할 수 있다.      
 
-하지만! js는 programmers로..  
+장단이 있겠지만  
+나는 백준 문제 풀이를 조금 더 선호하는 것 같다.   
+[백준 nodejs Runtime error 상황별 주의 사항 reference 글!](https://hanch-dev.tistory.com/4)
+하지만!   
+javascript는 일단 programmers로..  
 
 #### :+1:  Source Code Cpp 
 ```cpp
