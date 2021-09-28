@@ -136,7 +136,7 @@ callback으로 부터 받아와
 [Node Runtime Env 설명](https://www.youtube.com/watch?v=XUSHH0E-7zk&t=197s)  
 [Node non-blocking 설명](https://www.youtube.com/watch?v=jOupHNvDIq8&t=69s)  
 [Node 동작 원리](https://medium.com/@vdongbin/node-js-%EB%8F%99%EC%9E%91%EC%9B%90%EB%A6%AC-single-thread-event-driven-non-blocking-i-o-event-loop-ce97e58a8e21)    
-#### :love_you_gesture: 백준 입력 사항 by fs 모듈 and readline
+#### :love_you_gesture: 백준 입력 사항 by fs and readline
 어찌 되었든   
 ~~뭘 해도 호출 스택은 쌓이고 있다~~   
 ~~그래서 stack overflow가 유명한가?? 싶기도 하다??~~        
