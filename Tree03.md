@@ -59,7 +59,7 @@ int* 포인터 형태로 vector 길이를 계산해 사용 가능하다 하는�
 그래프, 트리, 정렬, 시뮬레이션을 중점적으로 연습해 보았는데   
 테스트를 돌리면 call stack size exceed를 꼬오오옥 만나게 된다.  
 결국 다른 언어로 최종 제출하게 된다.ㅠ      
-  
+~~(재귀가 거의 불가능하다)~~  
 #### :love_you_gesture: call stack size exceed  
 nodeJS stack 과 heap 영역은 v8 엔진에서 담당한다고 한다.  
 
