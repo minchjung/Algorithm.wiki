@@ -198,19 +198,20 @@ node Runtime의 입출력(I/O) 지원은 libuv에서 이루어 진다 하는데
 
 조금 모자란 생각인가?..   
 stack size를 늘리면 안되나?  
+~~내거 말고 ㅠ 채점 사이트꺼를..좀 늘려주면 안되나?~~      
 싶은데.. 해결이 잘 되지 않는 모양이다.   
 [:link: ](https://www.acmicpc.net/board/view/71516)    
 
-local cpu만 탓하면 안된다  
-내 컴퓨터에서도 코드 동작이 되겠지만  
-채점 할려면 서버에서도 같은 상황이 이뤄져야 한다.  
+~~local cpu stack을 늘려 봤자    
+채점 서버에서 stack size가 작으면 뭐...~~    
 
+문제 티어가 올라갈 수록 자바스크립트 제출 상황은  
+너무 횡..하다 ㅠ    
+놀라울 정도로 zero에 가깝다   
 일단은..  
 조금 heavy한 문제를  
 js로 다루지 않아야 할 것 같다.  
-문제 티어가 올라갈 수록 자바스크립트 제출 상황은  
-너무 횡..하다 ㅠ    
-놀라울 정도로 zero에 가깝다    
+  
 
 [백준 nodejs Runtime error 상황별 주의 사항 참고 글](https://hanch-dev.tistory.com/4)       
 [EventLoop 설명](https://www.youtube.com/watch?time_continue=658&v=8aGhZQkoFbQ&feature=emb_logo)    
