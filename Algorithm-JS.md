@@ -1,6 +1,6 @@
 ## [1. Matrix 90도 회전](https://github.com/minchjung/algorithm_js/blob/main/rotateMatrix.js)  
 
-####  문제 [T22]
+####  문제 [Toy22]
 90도, 180도 270도 360도 회전을 n번 했을때  
 회전된 행렬을 반환 
 #### Soln1 90도 회전
@@ -14,8 +14,8 @@
 4번 회전 : 회전 필요x 그대로!  
 => 4의 나머지로 해결!  
 
-## [2. Matrix 테두리 회전]()
-#### 문제[T23]
+## [2. Matrix 테두리 회전](https://github.com/minchjung/algorithm_js/blob/main/spiralTraversal.js)  
+#### 문제[Toy23]
 1. 바깥쪽 테두리를 순회하고   
 2. 안쪽 테두리를 순회  
 3. 모든 요소를 테두리 순회로 이어 붙여 return 
