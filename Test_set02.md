@@ -9,6 +9,7 @@
 :apple: 키-값, 조합, sorting을 이용   
 :apple: **문제점** : sorting 시간 초과   
 :apple: **해결** : 키-값 할당을 모두 한뒤 값(배열)을 반복문으로 따로 sorting => 시간 초과 해결  
+:apple: Binary_Search    
 ## 4. 합승 택시 
 :apple: dijkstra 최단거리   
 :apple: python3 우선순위 Q   
