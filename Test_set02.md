@@ -16,10 +16,11 @@
 from heapq import heappop, heappush
 from queue import PriorityQueue #<-시간 초과!!
 ```
+:star2: <이 부분 생각 못함 >   
 :apple: 시작 부터 모든 노드 까지의 최단 거리를 검색 하면서  
 　 각각 의 노드를 다시 시작 지점으로 A, B의 최단 거리를 구해서  
 　 비교 해주면 된다  
-:star2: <이 부분 생각 못함 >  
+
 ```py
     ans = dijkstra(s,a) + dijkstra(s,b)
     for together in range(1, n+1) :
