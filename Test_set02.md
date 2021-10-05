@@ -30,5 +30,44 @@ from queue import PriorityQueue #<-시간 초과!!
     return ans
 ```
 
+## 5. 광고 삽입 
+```py
+def solution(play_time, adv_time, logs):
+    x,y,z = map(int, play_time.split(":"))
+    a,b,c = map(int, adv_time.split(":"))
 
+    play_t = x*60*60 + y*60 + z
+    adv_t = a*60*60 + b*60 + c
+    board = [0]*(play_t +1)
+
+    for l in logs :
+        s, e = l.split("-") 
+        x,y,z =map(int, s.split(":"))
+        a,b,c =map(int, e.split(":"))
+        board[x*3600 +y*60 + z]+=1
+        board[a*3600 +b*60 + c]-=1
+    for _ in range(2) :
+        for i in range(1, play_t): 
+            board[i] = board[i-1] + board[i]
+
+    view =0 
+    time =0 
+    for i in range(adv_t-1, play_t): 
+        if i >= adv_t and view < board[i] - board[i-adv_t] : 
+            view = board[i] - board[i-adv_t]
+            time = i - adv_t + 1 
+    
+    h = time//3600; m = (time%3600)//60; s= (time%3600)%60
+    h = "0" + str(h) if h < 10 else str(h)
+    m = "0" + str(m) if m < 10 else str(m)
+    s = "0" + str(s) if s < 10 else str(s)
+
+    return h + ":" + m + ":" + s
+```
+아이디어는 몇가지 떠 올랐지만 어차피 통과 안되고   
+시간만 낭비 할 것같아    
+시작 부터 [카카오 공식 해설](https://tech.kakao.com/2021/01/25/2021-kakao-recruitment-round-1/)을 참고 했다.    
+코드는 없어서 확인은 안되지만   
+솔루션을 이해하고 구현만 했는데 테스트 케이스 2개가 통과가 안된다 ㅠㅠ    
+~~왜그러니 ㅠ~~  
 
