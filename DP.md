@@ -288,7 +288,7 @@ for i in range(1,N+1) :
         if curW > sackW : continue  
         dp[i][sackW] = max(dp[i-1][sackW-curW]+curV, dp[i-1][sackW])
 print(dp[N][K])
-``
+```
 ### 다시 또 와서 생각 
 :star2: 내 기준에서 난이도가 높은 DP 유형은   
 :star2: 케이스를 하위로 모두 쪼갤때,  
