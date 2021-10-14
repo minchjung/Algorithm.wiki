@@ -83,7 +83,8 @@ node runtime 환경에서는 함수가 호출될때
 즉, 아무 연산 없이 함수를 재귀적으로 호출만 해도 stack overflow가 쉽게 날 수 있다.   
 
 event-loop 와 callback 함수로 많은 내장 모듈이 구성되 있고     
-심지어 if문 조차도 콜백 함수로 처리 된다고 ... 한다..   
+심지어 if문 조차도 콜백 함수로 처리 된다고 ... 한다.. 
+10만번 보다 몇배 더 작은 횟수로도 call stack size를 훌쩍 넘길 수 있을 듯 하다.    
 
 #### :love_you_gesture: CS고찰 with NodeJS
 아래 참조 글과 영상에서 많이 배우게 되었는데     
