@@ -31,11 +31,11 @@ root(후위 순회 마지막 값)을
 자연스럽게 전위 순회 과정 그 자체가 된다.        
 
 재귀 탐색 과정이     
-`root -> leaf` 이기 때문에    
+`root - leaf` 이기 때문에    
 전위 순회 과정의 기본과 일치 하며,     
 왼쪽 leaf를 재귀(DFS)로 찾은 후,     
 오른쪽 leaf를 탐색하면    
-`root -> left leaf -> right leaf`    
+`root - left leaf - right leaf`    
 완벽히 전위 순회 과정임을 알 수 있다.   
 
 #### :lock:  배열 에서 특정 요소 index 찾기 by CPP 
