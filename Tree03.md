@@ -96,7 +96,7 @@ event-loop 와 callback 함수로 많은 내장 모듈이 구성되 있고
 nodejs 는 비동기로 시작해서 비동기로 끝나며      
 자바스크립트 single thread의 작업 처리 한계성을     
 nodeJs에서 non-block 비동기 처리로 이를 구현한다고 한다.          
-추가!! nodejs는 싱글 스레드가 아니다 
+추가!! nodejs는 싱글 스레드가 아니다   
 ~~다시 정리한다 반드시!!~~ 
 
 ⭐ 다시 왔다 ⭐ nodejs는  
@@ -114,10 +114,13 @@ nodejs 런타임 => 비동기 작업 => C++ 컴파일러 => 멀티 스레드
 구조임을 알 수 있을듯 하다.  
 
 그러나 스레드는 CPU 작업 단위이며,   
-CPU 병목현상에 우선적으로 처리된다.    
+CPU 병목 현상에 우선적으로 처리된다.    
 이는 OS에서 커널에서 수행한다.   
-C++ 컴파일러는 이 커널 영역 코드에 접근 할 수 있다.       
-OS마다 커널핵심이 다르며 동작도 당연히 다르게 될 수 있다.    
+C++ 컴파일러는 이 커널 영역 코드에,   
+built in library로 스레드에 직접 접근 할 수 있다.         
+물론, OS마다 커널 핵심이 다르며 동작도 당연히 다르게 될 수 있다.    
+method가 다르다 함     
+ex. linux-epoll, macOS-kqueue, windows-GetQueuedCompletionStatusEx  
  
 CPU의 병목현상을 잦게, 또 많이 일으키는 테스크가  
 nodejs 런타임에 발생하면,    
@@ -129,10 +132,11 @@ nodejs는 특정 상황에서
 정확하게 🌟멀🌟티🌟🌟스🌟레🌟드🌟로 동작한다.   
 
 특정 상황은 CPU 병목 현상을 일으키기 충분하며,    
-동시에 nodejs의 C++ 코드가 커널영역 통신을 일으키는 상황으로,   
-OS에서 결국, 멀티 스레드를 동작하게 하는 상황이라 할 수 있을 것 같다.   
-아래의 헛소리는 나중에 다시 정리해보자 ㅠ         
-
+동시에 nodejs의 C++ 코드가 커널영역 통신을 일으키는 상황이라 할 수 있을 듯 하다.         
+[C++](https://en.cppreference.com/w/cpp/thread)  
+[Nodejs Not so Single Threaded by Bryan Hughes](https://www.youtube.com/watch?v=zphcsoSJMvM)  
+아래의 헛소리는 나중에 다시 정리해보자 ㅠ    
+     
 #### :love_you_gesture:  NodeJS running all with javascript
 반면에 자바스크립트는 콜 스택이 하나로  
 호출 스택이 비워지길 기다리는 blocking 상태가  
