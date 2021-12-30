@@ -16,16 +16,16 @@ equal to the number of the target in array
 
 ### 🤟 Binary Search 
 Both upper and lower bound to be set by this Binary search     
-`arr[half] > target` means that the target on left side    
-thereby, end should be lower down to the half    
+`arr[half] > target` means that the target is on left   
+thereby, the `end` should be lower down to the half    
 CAUTION! as it to find the index of the bound,   
 `end = half` NOT `end = half -1`   
 BUT `start = half + 1`  
 
 ### 🔒 issue  
-Lets say that we have base array `arr= [-10,1,2,4,10,10,10]`    
+Lets say that we have this base array `arr= [-10,1,2,4,10,10,10]`    
 In this case, we cant get the upper lower index  
-since it is the last one  
+since the last is the one we want  
 we get `upper val =6`   
 though we expect `upper val = 7` (out of array)    
 You can see the code below to catch this case     
