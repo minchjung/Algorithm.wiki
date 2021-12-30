@@ -118,6 +118,8 @@ CPU 병목 현상에 우선적으로 처리된다.
 이는 OS에서 커널에서 수행한다.   
 C++ 컴파일러는 이 커널 영역 코드에,   
 built in library로 스레드에 직접 접근 할 수 있다.         
+[C++ std](https://en.cppreference.com/w/cpp/thread)    
+
 물론, OS마다 커널 핵심이 다르며 동작도 당연히 다르게 될 수 있다.    
 method가 다르다 함     
 ex. linux-epoll, macOS-kqueue, windows-GetQueuedCompletionStatusEx  
@@ -133,7 +135,6 @@ nodejs는 특정 상황에서
 
 특정 상황은 CPU 병목 현상을 일으키기 충분하며,    
 동시에 nodejs의 C++ 코드가 커널영역 통신을 일으키는 상황이라 할 수 있을 듯 하다.         
-[C++](https://en.cppreference.com/w/cpp/thread)  
 [Nodejs Not so Single Threaded by Bryan Hughes](https://www.youtube.com/watch?v=zphcsoSJMvM)    
 event-loop 가 dispatch 역할을 한다. 
 
