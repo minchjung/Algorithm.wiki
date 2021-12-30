@@ -135,9 +135,11 @@ nodejs는 특정 상황에서
 동시에 nodejs의 C++ 코드가 커널영역 통신을 일으키는 상황이라 할 수 있을 듯 하다.         
 [C++](https://en.cppreference.com/w/cpp/thread)  
 [Nodejs Not so Single Threaded by Bryan Hughes](https://www.youtube.com/watch?v=zphcsoSJMvM)    
-nodejs 비동기로 시작해서 비동기로 끝난다.    
-비동기 그 자체다.    
-왜.. 그러는지 알만 하다!  
+event-loop 가 dispatch 역할을 한다. 
+
+nodejs 비동기로 시작해서 비동기로 끝난다.        
+비동기 그 자체다.!! 라는 말을         
+비로소 이해할 수 있을 것 같다.      
 
 아래의 헛소리는 나중에 다시 정리해보자 ㅠ    
      
