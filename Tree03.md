@@ -134,7 +134,11 @@ nodejs는 특정 상황에서
 특정 상황은 CPU 병목 현상을 일으키기 충분하며,    
 동시에 nodejs의 C++ 코드가 커널영역 통신을 일으키는 상황이라 할 수 있을 듯 하다.         
 [C++](https://en.cppreference.com/w/cpp/thread)  
-[Nodejs Not so Single Threaded by Bryan Hughes](https://www.youtube.com/watch?v=zphcsoSJMvM)  
+[Nodejs Not so Single Threaded by Bryan Hughes](https://www.youtube.com/watch?v=zphcsoSJMvM)    
+nodejs 비동기로 시작해서 비동기로 끝난다.    
+비동기 그 자체다.    
+왜.. 그러는지 알만 하다!  
+
 아래의 헛소리는 나중에 다시 정리해보자 ㅠ    
      
 #### :love_you_gesture:  NodeJS running all with javascript
