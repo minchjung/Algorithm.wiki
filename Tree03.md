@@ -135,15 +135,20 @@ nodejs는 특정 상황에서
 
 특정 상황은 CPU 병목 현상을 일으키기 충분하며,    
 동시에 nodejs의 C++ 코드가 커널영역 통신을 일으키는 상황이라 할 수 있을 듯 하다.         
-[Nodejs Not so Single Threaded by Bryan Hughes](https://www.youtube.com/watch?v=zphcsoSJMvM)    
-event-loop 가 dispatch 역할을 한다. 
+C++ 코드는 비동기 작업 처리시 default set으로 스레드에 접근 하기 때문에,  
+javascript 코드로 비동기 요청 처리시   
+nodejs runtime 이라면 위 상황으로 직결됨을 알 수 있다.     
+여기서, event-loop 가 C++ 와 javascript의 dispatch 역할을 한다. 
 
 nodejs 비동기로 시작해서 비동기로 끝난다.        
 비동기 그 자체다.!! 라는 말을         
 비로소 이해할 수 있을 것 같다.      
+[The Node.js Event Loop: Not So Single Threaded by Bryan Hughes](https://www.youtube.com/watch?v=zphcsoSJMvM)     
 
-아래의 헛소리는 나중에 다시 정리해보자 ㅠ    
+
      
+아래의 헛소리는 나중에 다시 정리해보자 ㅠ      
+
 #### :love_you_gesture:  NodeJS running all with javascript
 반면에 자바스크립트는 콜 스택이 하나로  
 호출 스택이 비워지길 기다리는 blocking 상태가  
