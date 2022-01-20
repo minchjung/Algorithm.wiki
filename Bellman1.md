@@ -13,7 +13,7 @@ the minimum distance get updated on every visit
 
 Not work on **negative cycle**  
 For this problem, you just need to find out whether this graph has negative cycle or not    
-,which also means that Bellman Fords cycle works wont go infinite loop      
+,which also means that the cycle wont fall into infinite loop      
 [Bellman Fords Reference ](https://ratsgo.github.io/data%20structure&algorithm/2017/11/27/bellmanford/)  
 
 
