@@ -4,8 +4,8 @@
 ## ☝️ Bellman Fords Algorithm
 Bellman Fords is to find optimize of the **min distance**  
 from start position of the weighted graph to every vertex             
-Unlike Dijkstra algorithm, its perfectly works to get min distance on **cyclic graph**
-with negative node        
+Unlike Dijkstra algorithm, its perfectly works to get min distance on cyclic graph
+**with negative node**         
 
 Comparing the distance calculated through the current node   
 with the distance that already exists,  
@@ -13,7 +13,7 @@ the minimum distance get updated on every visit
 
 Not work on **negative cycle**  
 For this problem, you just need to find out whether this graph has negative cycle or not    
-,which also means that Bellman Fords works or not      
+,which also means that Bellman Fords cycle works wont go infinite loop      
 [Bellman Fords Reference ](https://ratsgo.github.io/data%20structure&algorithm/2017/11/27/bellmanford/)  
 
 
